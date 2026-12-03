@@ -8,7 +8,7 @@ mkdir -p "$dst"
 cp "$src"/*.service "$src"/*.timer "$dst"/
 systemctl --user daemon-reload
 systemctl --user enable lshobby.service
-for t in lshobby-deploy lshobby-digest lshobby-notion-backup lshobby-backup; do
+for t in lshobby-deploy lshobby-digest lshobby-notion-backup lshobby-backup lshobby-backfill; do
   systemctl --user enable --now "$t.timer"
 done
 systemctl --user list-timers 'lshobby-*' --no-pager

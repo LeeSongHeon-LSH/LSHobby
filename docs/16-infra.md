@@ -200,7 +200,7 @@ supabase/migrations/20260814224424_initial_schema.sql   ← §9 DDL 원본
 - **Supabase Free**: DB 500MB · Storage 1GB · 자동 백업 없음 → **`pg_dump` 주 1회**(NFR-04). 장기 무활동 시 프로젝트 일시정지 가능(상시 사용이면 무관)
 - **호스팅 비용 0원**: 집 PC + Tailscale(개인 무료 플랜) + GitHub Pages. 대역폭 한도라는 개념 자체가 사라졌다
 - 락인 회피(§2.2): DB·Storage가 전부 Supabase(표준 Postgres)에 있으므로 호스팅 이전은 재배포 수준, Supabase 이전은 `pg_dump` 복원 수준 — 2026-08-30 Vercel → 집 PC 이전이 이 원칙의 실증
-- **Gemini API = 결제수단 미연결 무료 등급**(§16.13): 과금이 구조적으로 불가능한 상태를 유지한다. 2026-09-09에 OpenAI·Anthropic 유료 키로 백필을 옮기는 안을 검토했으나 **보류** — 붙일 자리가 백필 배치뿐이고 총 호출이 100회 남짓이라 무료 한도로 며칠 더 도는 쪽을 택했다. 재론 조건: 백필이 한 달 넘게 안 끝나거나 새 언어가 추가될 때
+- **Gemini API = 결제수단 미연결 무료 등급**(§16.13): 과금이 구조적으로 불가능한 상태를 유지한다. 2026-09-09에 OpenAI·Anthropic 유료 키로 백필을 옮기는 안을 검토했으나 **보류** — 붙일 자리가 백필 배치뿐이고 총 호출이 100회 남짓이라 무료 한도로 며칠 더 도는 쪽을 택했다. 재론 조건: 백필이 한 달 넘게 안 끝나거나 새 언어가 추가될 때. **2026-12-03 재론**: en 199/300으로 석 달째 안 끝났는데, 원인은 한도가 아니라 손으로만 돌린 것이었다 → 무료 등급 그대로 매일 타이머(§16.14). AI Pro 구독의 월 $10 Cloud 크레딧은 결제수단 연결 결제 계정(AI Studio는 $5 선불)이 전제라 이 원칙과 부딪혀 쓰지 않았다. 매달 새 단어 들여오기는 안 본 단어(es 99·en 272)가 한 달치(약 100개) 아래로 줄면 단어 출처부터 정해서 다룬다
 - **DB는 원격 Supabase 유지 — 로컬 DB 전환 보류** (2026-09-09 검토): "궤적이 쌓이면 무료 한도를 넘을 것"이라는 우려로 로컬 DB + GitHub 백업 + 미니PC 이전 안을 검토했으나 **보류**. 실측이 전제를 뒤집는다 — 2026-09-09 기준 pg_dump 76KB · 17표 약 1,500행 · 복습 로그 221행/20일. 복습 1회 ≈ 100바이트라 하루 500회여도 연 20MB 미만, 500MB 한도는 이 쓰기 속도로는 사실상 무한이다. 무료 플랜의 실제 위험은 용량이 아니라 7일 무활동 일시정지인데 §16.14 타이머가 매일 DB를 건드려 걸리지 않는다. 구조상 전환은 재배포가 아니라 **재작성**이다 — 브라우저→PostgREST 직행 호출 59곳과 RLS 보안 경계를 서버 코드·세션으로 옮겨야 하고, 코드를 안 건드리려면 Supabase 스택 셀프호스트(컨테이너 8개)뿐이다. **DB 파일을 git에 넣는 백업은 채택하지 않는다** — 바이너리라 diff 없이 히스토리만 부풀고, 생각 데이터 외부 반출 금지(§16.11)와 충돌한다(private 리포도 외부다). 지금 구조가 이미 "원본 Supabase + 사본 집 PC(주 1회 복원 리허설, §16.14)" 두 벌이며, 미니PC 이전은 앱 배포 + 타이머 설치로 끝나고 데이터 이사가 없다. 재론 조건: pg_dump가 100MB를 넘을 때, Supabase가 무료 플랜 조건을 바꿀 때, 인터넷 없이 집 안에서만 써야 할 때. 그때의 경로는 락인 회피 원칙대로 `pg_dump` 복원 → 셀프호스트 Supabase 또는 서버 코드 전환
 
 **Google AI Pro 학생 플랜 만료 대비 (2027-09 무렵, 12개월 무료 → 유료 자동 전환)**
@@ -268,7 +268,7 @@ supabase/migrations/20260814224424_initial_schema.sql   ← §9 DDL 원본
 
 ### 16.13 수동·반자동 배치 (`scripts/`)
 
-타이머(§16.14)가 아니라 **사람이 필요할 때 손으로** 돌리는 스크립트들. 전부 `node --env-file=.env scripts/<이름>`이며 Supabase는 `SUPABASE_SERVICE_ROLE_KEY`(RLS 우회)로 붙는다.
+타이머(§16.14)가 아니라 **사람이 필요할 때 손으로** 돌리는 스크립트들(`backfill-sentences.mjs`만 2026-12-03부터 `lshobby-backfill.timer`가 매일 돌린다 — 손으로 돌릴 땐 `systemctl --user start lshobby-backfill`, 인자가 필요하면 `flock -n ~/.lshobby/backfill.lock node --env-file=.env scripts/backfill-sentences.mjs en`. 타이머와 겹치면 예문이 두 벌 들어가기 때문이다). 전부 `node --env-file=.env scripts/<이름>`이며 Supabase는 `SUPABASE_SERVICE_ROLE_KEY`(RLS 우회)로 붙는다.
 
 | 스크립트 | 하는 일 | 비밀 | 재실행 안전 |
 |---|---|---|---|
@@ -290,6 +290,7 @@ cron 두 줄(다이제스트 00:30·Notion 백업 00:40)을 **`systemd --user` �
 | `lshobby-digest.timer` | 매일 00:30 | `digest-thoughts.mjs` — 로컬 Ollama 하루 요약 (§16.11) |
 | `lshobby-notion-backup.timer` | 매일 00:40 | `sync-notion-backup.mjs` — 책·단어 Notion 미러 (§16.12) |
 | `lshobby-backup.timer` | 일요일 01:00 | `backup-db.sh` — pg_dump + 복원 리허설 (NFR-04) |
+| `lshobby-backfill.timer` | 매일 09:30 | `backfill-sentences.mjs` — 예문 0개 단어 채우기 (§16.13). Gemini 일일 한도가 태평양 자정(07:00/08:00 UTC)에 풀린 뒤에 돈다. 하나라도 채웠으면 한도·장애에 걸려도 0으로 끝나 다음 날 이어지고, **남은 일이 있는데 하나도 못 했으면 exit 2 → 알림**(429가 첫 호출부터·Gemini 장애 지속·Tatoeba 전멸). 다 채운 뒤에도 새로 추가한 단어와 계속 실패하는 단어(✗)는 매일 다시 시도한다 — es가 en보다 먼저 돌아 하루 ~20회를 먼저 쓴다. 실패 단어만 남아 매일 알림이 오면 사람이 볼 때다 (2026-12-03) |
 
 **cron 대신 타이머인 이유** — 세 가지가 공짜로 따라온다.
 - **실패 알림**: 서비스마다 `OnFailure=lshobby-alert@%n.service` → `scripts/alert.sh` (배포 스크립트도 같은 경로). **ntfy.sh 푸시** + `~/.lshobby/alerts.log` 한 줄. 토픽 이름은 `~/.lshobby/ntfy-topic` 한 줄, 폰의 ntfy 앱이 같은 토픽을 구독한다 — 파일이 없으면 기록만 남는다. 처음엔 `notify-send`였는데 이 PC엔 데스크톱 세션이 없어(`DISPLAY` 없음) 매번 `org.freedesktop.Notifications` 없음으로 실패했고, 그래서 Notion 백업이 2026-10-09부터 17일간 매일 실패해도 아무도 몰랐다(2026-10-25). 다이제스트는 "전부 건너뜀"(Ollama 다운)을 실패로 끝내도록 고쳤다 — 일부 건너뜀은 다음 실행 재시도가 정상 경로라 조용히 0.
