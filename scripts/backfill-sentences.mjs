@@ -10,6 +10,7 @@
 // - 무료 한도가 짜서(실측 일 ~20회) 호출을 묶는다: 번역은 16단어 1호출, 생성은 8단어 1호출
 // - 429는 1분 대기 후 1회 재시도로 분당/일일 한도를 구분, 일일 한도면 중단 후 다음 날 재개
 // - 5xx·연결 실패는 30초 간격 2회 재시도 후 Gemini만 끈다 — Tatoeba 원문으로 되는 단어는 계속 채운다
+// - 남은 일이 있는데 하나도 처리 못 한 실행은 exit 2 — 타이머 실패 알림이 "멈춤"을 잡게
 // - 성공(예문 1개 이상 확보)한 단어만 *_sentence_fetch에 마킹 → 퀴즈 lazy 경로는 캐시 히트
 import { createClient } from "@supabase/supabase-js";
 
@@ -271,6 +272,9 @@ async function generateBatch(cfg, words) {
 }
 
 // ---------- 백필 본체 ----------
+// 할 일이 있었는데 하나도 못 했으면 0이 아닌 코드로 끝낸다 — 타이머(lshobby-backfill)에서 429·장애를
+// 0으로 넘기면 알림도 성공 도장도 "잘 돈다"가 되어 백필이 몇 달씩 멈춰도 모른다
+const total = { pending: 0, progress: 0 };
 async function backfillLang(code) {
   const cfg = LANGS[code];
   console.log(`\n=== ${cfg.label} (${code}) ===`);
@@ -382,6 +386,8 @@ async function backfillLang(code) {
     }
   }
 
+  total.pending += untranslated.length + targets.length;
+  total.progress += translatedExisting + stat.done;
   console.log(
     `${cfg.label} 완료: tatoeba ${stat.tatoeba} · 생성 ${stat.generated} · 실패 ${stat.failed} · Tatoeba 미응답 ${stat.unreached} · 잔여 ${targets.length - stat.done - stat.failed}` +
       (translatedExisting ? ` · 기존 예문 번역 ${translatedExisting}` : ""),
@@ -396,3 +402,7 @@ console.log(`\nGemini 호출 ${geminiCalls}/${BUDGET}회 사용.`);
 if (budgetExhausted) console.log("한도로 중단됨 — 내일 같은 명령으로 재실행하면 이어서 진행됩니다.");
 else if (geminiDown)
   console.log("Gemini 장애로 번역·생성이 필요한 단어는 건너뛰었습니다 — 재실행하면 그 단어부터 이어서 진행됩니다.");
+if (total.pending > 0 && total.progress === 0) {
+  console.error(`진척 없음: 남은 ${total.pending}건 중 하나도 처리하지 못했습니다 (사유는 위 로그).`);
+  process.exit(2);
+}

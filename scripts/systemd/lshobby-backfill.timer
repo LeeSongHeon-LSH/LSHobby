@@ -1,0 +1,12 @@
+[Unit]
+Description=LSHobby 예문 백필 (Tatoeba + Gemini 무료 등급, 예문 0개 단어만) — 타이머
+
+[Timer]
+# Gemini 일일 한도는 태평양 자정(07:00/08:00 UTC)에 풀린다 — 그 뒤에 돌아야 하루치를 다 쓴다
+OnCalendar=*-*-* 09:30:00 UTC
+# PC가 꺼져 있어 놓친 회차는 켜지면 바로 돈다 (cron엔 없던 것)
+Persistent=true
+Unit=lshobby-backfill.service
+
+[Install]
+WantedBy=timers.target
