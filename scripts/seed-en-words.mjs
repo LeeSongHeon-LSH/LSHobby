@@ -1,5 +1,5 @@
 // 영어 시드 300단어 (B1-B2 중심 + C1 일부) — 빈 테이블일 때만 시딩 (seed-es-words.mjs와 동일 정책)
-// 실행: node --env-file=.env scripts/seed-en-words.mjs
+// 실행: node --env-file=.env scripts/seed-en-words.mjs — TOEIC 단어(import-en-tsl.mjs)보다 먼저
 import { createClient } from "@supabase/supabase-js";
 import { readFileSync } from "node:fs";
 

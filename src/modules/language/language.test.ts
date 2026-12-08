@@ -1,4 +1,5 @@
 import { beforeEach, describe, expect, it, vi } from "vitest";
+import { readFileSync } from "node:fs";
 import { esConfig } from "./es";
 import { enConfig } from "./en";
 import { configFor, languageConfigs } from "./registry";
@@ -239,17 +240,30 @@ describe("StudySession (세션 구성 — 소개·재출제·복습 우선, 2026
     const s = new StudySession([w(1), review(10), review(11)], stat([[10, 2, 1], [11, 2, 2]]), NOW, fixed);
     expect(drain(s)).toEqual(["quiz:10", "quiz:11", "intro:1", "quiz:1", "quiz:1", "quiz:1"]);
   });
-  it("복습은 정답률 낮은 순, 같으면 오래 안 본 순", () => {
-    const words = [
-      review(1, { last_review: "2026-08-12T00:00:00Z" }),
-      review(2, { last_review: "2026-08-01T00:00:00Z" }),
-      review(3),
+  it("복습은 정답률 구간 낮은 순 — 구간 안은 난수라 오래 안 본 순을 따르지 않는다", () => {
+    const words = () => [
+      review(1, { last_review: "2026-08-01T00:00:00Z" }),
+      review(2, { last_review: "2026-08-02T00:00:00Z" }),
+      review(3, { last_review: "2026-08-03T00:00:00Z" }),
+      review(4, { last_review: "2026-08-04T00:00:00Z" }),
+      review(5),
     ];
-    expect(drain(new StudySession(words, stat([[1, 4, 4], [2, 4, 4], [3, 4, 1]]), NOW, fixed))).toEqual([
-      "quiz:3",
-      "quiz:2",
-      "quiz:1",
-    ]);
+    const stats = () => stat([[1, 4, 4], [2, 4, 4], [3, 4, 4], [4, 4, 4], [5, 4, 1]]);
+    const order = (seed: string) => drain(new StudySession(words(), stats(), NOW, seededRandom(seed)));
+    expect(order("a")[0]).toBe("quiz:5"); // 정답률 25%가 100% 구간보다 먼저
+    const seeds = ["a", "b", "c", "d", "e"].map((x) => order(x).slice(1).join());
+    expect(new Set(seeds).size).toBeGreaterThan(1); // 같은 구간 안은 시드마다 달라진다
+  });
+  it("정답률 구간은 4등분 — 경계(25·50·75%)에서 갈리고 75%와 100%는 같은 구간", () => {
+    // 한 구간 안에 있으면 난수로 섞이고, 구간이 다르면 낮은 쪽이 시드와 무관하게 먼저다
+    const firstOf = (a: [number, number], b: [number, number], seed: string) =>
+      drain(new StudySession([review(1), review(2)], stat([[1, ...a], [2, ...b]]), NOW, seededRandom(seed)))[0];
+    const seeds = ["a", "b", "c", "d", "e", "f", "g", "h"];
+    const alwaysFirst = (a: [number, number], b: [number, number]) => seeds.every((x) => firstOf(a, b, x) === "quiz:1");
+    expect(alwaysFirst([100, 24], [100, 25])).toBe(true);
+    expect(alwaysFirst([100, 49], [100, 50])).toBe(true);
+    expect(alwaysFirst([100, 74], [100, 75])).toBe(true);
+    expect(alwaysFirst([4, 3], [4, 4])).toBe(false); // 75%와 100%는 한 구간 — 섞인다
   });
   it("due 아닌 카드는 내지 않는다 — 다 떨어지면 세션이 끝난다", () => {
     const s = new StudySession([review(1, { due: future })], stat([[1, 1, 1]]), NOW, fixed);
@@ -614,5 +628,27 @@ describe("PostgREST 1000행 상한 (max_rows는 집합 반환 함수에도 걸�
 
     expect(stats.size).toBe(1500);
     for (const call of rpcCalls) expect(call.orders).toEqual([["word_id", true]]);
+  });
+});
+
+describe("영어 시드 데이터 (en_words + TOEIC Service List)", () => {
+  const load = (f: string): { word: string; meaning: string; norm: string }[] =>
+    JSON.parse(readFileSync(new URL(`../../../supabase/seed/${f}`, import.meta.url), "utf8"));
+  const rows = [...load("en_words.json"), ...load("en_tsl_words.json")];
+
+  it("뜻 전체가 같은 단어가 없다 — 뜻→단어 채점은 그 행의 단어만 정답이라 아는 단어가 오답이 된다", () => {
+    const seen = new Map<string, string>();
+    const clashes: string[] = [];
+    for (const r of rows) {
+      const key = r.meaning.replace(/\s+/g, "");
+      const other = seen.get(key);
+      if (other) clashes.push(`${other}/${r.word}=${r.meaning}`);
+      else seen.set(key, r.word);
+    }
+    expect(clashes).toEqual([]);
+  });
+  it("norm은 enConfig.normalize 결과이고 두 파일을 합쳐도 겹치지 않는다", () => {
+    for (const r of rows) expect(r.norm).toBe(enConfig.normalize(r.word));
+    expect(new Set(rows.map((r) => r.norm)).size).toBe(rows.length);
   });
 });

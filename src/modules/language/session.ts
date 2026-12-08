@@ -8,7 +8,7 @@ import type { LanguageConfig } from "./types";
  *
  *   ① 세션 안에서 due가 다시 도래한 Learning·Relearning 카드 (FSRS 학습 스텝 1·5·15분)
  *   ② 소개 카드를 본 뒤 몇 장 지난 단어의 첫 인출
- *   ③ due 지난 복습 — 정답률 오름차순 → 오래 안 본 순 → 난수
+ *   ③ due 지난 복습 — 정답률 구간(4등분) 낮은 순, 구간 안은 난수
  *   ④ 신규 — 하루 고정 난수로 섞고, 상한 12개·세션 정답률 75% 가드 안에서만
  *   ⑤ 남은 것이 대기 카드뿐이면 due를 기다리지 않고 낸다 (Anki의 learn-ahead)
  *   전부 비면 세션 끝. due 아닌 카드는 내지 않는다 (#81이 막은 "연습이 일정을 덮어쓰기").
@@ -70,13 +70,11 @@ export class StudySession {
       const s = stats.get(w.id);
       return s && s.reviews > 0 ? s.correct / s.reviews : 0;
     };
-    const lastSeen = (w: Word): number => (w.last_review ? new Date(w.last_review).getTime() : 0);
+    // 구간 안을 "오래 안 본 순"으로 두면 예전에 id(=알파벳) 순으로 풀던 순서가 그대로 되살아난다 (2026-12-08)
+    const band = (w: Word): number => Math.min(3, Math.floor(accuracy(w) * 4));
     this.reviews = words
       .filter((w) => !isNew(w) && isDue(w, now))
-      .sort(
-        (a, b) =>
-          accuracy(a) - accuracy(b) || lastSeen(a) - lastSeen(b) || shuffle.get(a.id)! - shuffle.get(b.id)!,
-      );
+      .sort((a, b) => band(a) - band(b) || shuffle.get(a.id)! - shuffle.get(b.id)!);
     this.fresh = words.filter(isNew).sort((a, b) => shuffle.get(a.id)! - shuffle.get(b.id)!);
   }
 
