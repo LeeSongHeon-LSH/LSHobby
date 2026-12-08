@@ -17,6 +17,7 @@ export const enConfig: LanguageConfig = {
   hasGender: false,
   speechLang: "en-US",
   inputPlaceholder: "english...",
-  accentChars: [],
-  altKeyMap: {},
+  // résumé(TSL) — 별도 단어 resume와 norm이 갈라야 해서 악센트를 남겼고, 입력 수단이 없으면 못 맞힌다
+  accentChars: ["é"],
+  altKeyMap: { e: "é" },
 };

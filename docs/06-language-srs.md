@@ -17,6 +17,7 @@
 - 각 테이블이 **자기 SRS 컬럼을 보유** (공용 review_state 테이블 없음 — reflection에서 지적한 다형 참조 문제를 언어 모듈 안에 또 만들지 않음)
 - 퀴즈/SRS/통계 로직은 **코드 레벨 공용 엔진 한 벌**. 언어 추가 = 테이블 1개 + config 등록
 - 언어 config는 **코드 객체**(`LanguageConfig` — 단어·리뷰로그·예문·fetch 테이블명, 집계 RPC명 `wordStatsFn`/`dailyStatsFn`, `normalize`, `gradeLenient`, `hasGender`, Tatoeba 언어코드·번역 우선순위, `speechLang`, 입력 보조 `accentChars`/`altKeyMap`) — DB에 언어 메타 테이블 없음
+- **영어 단어 출처** (2026-12-08): B1–B2 시드 300(`supabase/seed/en_words.json`) + **TOEIC Service List 1.2** 1,225(`en_tsl_words.json`, 기존과 겹친 24개·복수형 salespeople 제외, `scripts/import-en-tsl.mjs`로 덧붙임 — 없는 norm만 넣어 재실행 안전, 새 DB면 seed 다음에). TSL은 CC BY-SA 4.0이라 뜻을 붙인 파일도 같은 라이선스 — 출처는 `supabase/seed/TSL-LICENSE.md`. 한국어 뜻은 TSL의 쉬운 영어 정의를 기준으로 붙였다. **뜻 전체가 같은 단어를 두지 않는다** — 뜻→단어 채점은 그 행의 단어만 정답이라 apple/apology("사과") 같은 쌍은 아는 단어를 Again으로 떨어뜨린다(시드 테스트가 지킨다). résumé 때문에 en에도 é 입력 보조가 있다. 예문은 매일 백필 타이머가 언어당 200단어씩 채운다(`--limit`)
 - **중복차단(norm)**: 스페인어 = 모음 악센트 제거·ñ 유지·trim·소문자 / 영어 = trim·소문자. **앞뒤 공백만** 무시한다
 - **채점** (`gradeAnswer`, 언어 공통 — 언어별 차이는 config의 `gradeLenient`뿐):
   - 입력·정답 모두 소문자화 + **모든 공백 제거** 후 비교 ("일 하다" = "일하다") — norm과 달리 내부 공백도 무시
@@ -31,7 +32,7 @@
 - **FSRS** (`ts-fsrs` 라이브러리). 단어당 stability, difficulty, due, state 저장
 - **학습 스텝 3단계** (2026-09-16, #99): `fsrs({ learning_steps: ["1m","5m","15m"], relearning_steps: 같음 })`. 새 단어는 같은 세션에서 Good 세 번(첫 Good은 1분을 건너뛰어 5분·15분·졸업)에 Review로 간다. 나머지 파라미터는 기본값
 - **평가 입력**: 단어→뜻은 뒤집기 카드의 [틀림/맞음] 자기 채점(←→로 오가고 Enter), 뜻→단어·빈칸은 타이핑 자동 채점. 둘 다 정답=Good, 오답=Again 이분 매핑. 4단계 버튼은 두지 않는다(판단 부담 대비 이득이 작다)
-- **세션 구성** (`session.StudySession`, 2026-09-16 #99): ① 세션 안에서 due가 다시 온 Learning·Relearning → ② 소개 뒤 세 장 지난 단어의 첫 인출 → ③ due 지난 복습(정답률 오름차순 → 오래 안 본 순 → 난수) → ④ 신규(하루 고정 난수 순, 세션당 12개, 채점 10회 이후 세션 정답률 75% 미만이면 중단) → ⑤ 대기 카드만 남으면 due를 기다리지 않고 낸다. 전부 비면 끝. **due 아닌 카드는 내지 않는다**
+- **세션 구성** (`session.StudySession`, 2026-09-16 #99): ① 세션 안에서 due가 다시 온 Learning·Relearning → ② 소개 뒤 세 장 지난 단어의 첫 인출 → ③ due 지난 복습(정답률 4등분 구간 낮은 순, 구간 안은 하루 고정 난수 — 2026-12-08: "오래 안 본 순"이 예전 id·알파벳 순 풀이를 되살려 뺐다) → ④ 신규(하루 고정 난수 순, 세션당 12개, 채점 10회 이후 세션 정답률 75% 미만이면 중단) → ⑤ 대기 카드만 남으면 due를 기다리지 않고 낸다. 전부 비면 끝. **due 아닌 카드는 내지 않는다**
 - **소개 카드**: New이거나 정답 기록이 0회인 단어의 첫 등장 — 단어·뜻·예문(있으면)·TTS, [알겠음]으로 넘김, FSRS 미기록. 첫 인출은 다른 카드 셋을 지난 뒤. 소개 카드는 예문 캐시가 없는 첫 등장이라 세션 시작 때 `upcomingFresh()`로 오늘 소개될 신규의 예문을 하나씩 미리 받는다(cf6bf4e)
 - **방향은 수용 먼저**(`pickDirection`): New·Learning·Relearning은 단어→뜻 뒤집기만. Review는 단어→뜻·뜻→단어 반반 + 30% 빈칸 시도. Review 안의 승급 기준(stability ≥ 7일이면 산출만)과 문장 만들기는 2단계(§6.6 21)
 - **끝 화면**: 이번 세션 맞힌 수, 소개한 새 단어 수, 내일까지 due인 단어 수. "더 하기"는 없다 — #81이 없앤 자유 모드의 부활이라서

@@ -1,0 +1,6127 @@
+[
+ {
+  "word": "mister",
+  "meaning": "씨, 선생님",
+  "norm": "mister"
+ },
+ {
+  "word": "vacation",
+  "meaning": "휴가, 방학",
+  "norm": "vacation"
+ },
+ {
+  "word": "client",
+  "meaning": "고객, 의뢰인",
+  "norm": "client"
+ },
+ {
+  "word": "e-book",
+  "meaning": "전자책",
+  "norm": "e-book"
+ },
+ {
+  "word": "airport",
+  "meaning": "공항",
+  "norm": "airport"
+ },
+ {
+  "word": "memo",
+  "meaning": "메모, 회람",
+  "norm": "memo"
+ },
+ {
+  "word": "reservation",
+  "meaning": "예약",
+  "norm": "reservation"
+ },
+ {
+  "word": "logical",
+  "meaning": "논리적인, 타당한",
+  "norm": "logical"
+ },
+ {
+  "word": "fax",
+  "meaning": "팩스를 보내다, 팩스",
+  "norm": "fax"
+ },
+ {
+  "word": "o'clock",
+  "meaning": "시, 정각",
+  "norm": "o'clock"
+ },
+ {
+  "word": "sincerely",
+  "meaning": "진심으로, 성실하게",
+  "norm": "sincerely"
+ },
+ {
+  "word": "sometime",
+  "meaning": "언젠가, 어느 때",
+  "norm": "sometime"
+ },
+ {
+  "word": "supervisor",
+  "meaning": "관리자, 감독관, 상사",
+  "norm": "supervisor"
+ },
+ {
+  "word": "refund",
+  "meaning": "환불하다, 환불",
+  "norm": "refund"
+ },
+ {
+  "word": "goods",
+  "meaning": "상품, 제품, 물품",
+  "norm": "goods"
+ },
+ {
+  "word": "workshop",
+  "meaning": "작업장, 공방, 연수회",
+  "norm": "workshop"
+ },
+ {
+  "word": "downtown",
+  "meaning": "시내, 도심, 번화가",
+  "norm": "downtown"
+ },
+ {
+  "word": "deadline",
+  "meaning": "마감일, 기한",
+  "norm": "deadline"
+ },
+ {
+  "word": "invoice",
+  "meaning": "송장, 청구서",
+  "norm": "invoice"
+ },
+ {
+  "word": "brochure",
+  "meaning": "안내 책자, 소책자",
+  "norm": "brochure"
+ },
+ {
+  "word": "noon",
+  "meaning": "정오",
+  "norm": "noon"
+ },
+ {
+  "word": "accountant",
+  "meaning": "회계사, 경리",
+  "norm": "accountant"
+ },
+ {
+  "word": "clerk",
+  "meaning": "점원, 사무원, 직원",
+  "norm": "clerk"
+ },
+ {
+  "word": "lobby",
+  "meaning": "로비, 현관",
+  "norm": "lobby"
+ },
+ {
+  "word": "publish",
+  "meaning": "출판하다, 발행하다, 게재하다",
+  "norm": "publish"
+ },
+ {
+  "word": "résumé",
+  "meaning": "이력서",
+  "norm": "résumé"
+ },
+ {
+  "word": "enclose",
+  "meaning": "동봉하다, 둘러싸다",
+  "norm": "enclose"
+ },
+ {
+  "word": "applicant",
+  "meaning": "지원자, 신청자",
+  "norm": "applicant"
+ },
+ {
+  "word": "seminar",
+  "meaning": "세미나, 연구회",
+  "norm": "seminar"
+ },
+ {
+  "word": "technician",
+  "meaning": "기술자, 기사",
+  "norm": "technician"
+ },
+ {
+  "word": "cloth",
+  "meaning": "천, 옷감, 행주",
+  "norm": "cloth"
+ },
+ {
+  "word": "fare",
+  "meaning": "요금, 운임",
+  "norm": "fare"
+ },
+ {
+  "word": "receipt",
+  "meaning": "영수증, 수령",
+  "norm": "receipt"
+ },
+ {
+  "word": "traveler",
+  "meaning": "여행자",
+  "norm": "traveler"
+ },
+ {
+  "word": "caller",
+  "meaning": "전화 건 사람, 방문객",
+  "norm": "caller"
+ },
+ {
+  "word": "subway",
+  "meaning": "지하철, 지하도",
+  "norm": "subway"
+ },
+ {
+  "word": "luggage",
+  "meaning": "여행 가방, 짐",
+  "norm": "luggage"
+ },
+ {
+  "word": "shipment",
+  "meaning": "배송, 수송품, 선적",
+  "norm": "shipment"
+ },
+ {
+  "word": "infer",
+  "meaning": "추론하다, 유추하다",
+  "norm": "infer"
+ },
+ {
+  "word": "waiter",
+  "meaning": "웨이터, 종업원",
+  "norm": "waiter"
+ },
+ {
+  "word": "rental",
+  "meaning": "임대, 대여, 임대료",
+  "norm": "rental"
+ },
+ {
+  "word": "warranty",
+  "meaning": "품질 보증, 보증서",
+  "norm": "warranty"
+ },
+ {
+  "word": "cafeteria",
+  "meaning": "구내식당, 카페테리아",
+  "norm": "cafeteria"
+ },
+ {
+  "word": "chef",
+  "meaning": "요리사, 주방장",
+  "norm": "chef"
+ },
+ {
+  "word": "elevator",
+  "meaning": "엘리베이터, 승강기",
+  "norm": "elevator"
+ },
+ {
+  "word": "reception",
+  "meaning": "환영, 접수처, 환영회",
+  "norm": "reception"
+ },
+ {
+  "word": "correctly",
+  "meaning": "정확하게, 올바르게",
+  "norm": "correctly"
+ },
+ {
+  "word": "lease",
+  "meaning": "임대하다, 임차하다",
+  "norm": "lease"
+ },
+ {
+  "word": "bicycle",
+  "meaning": "자전거",
+  "norm": "bicycle"
+ },
+ {
+  "word": "notify",
+  "meaning": "통지하다, 알리다",
+  "norm": "notify"
+ },
+ {
+  "word": "preview",
+  "meaning": "시사회, 미리 보기, 예고편",
+  "norm": "preview"
+ },
+ {
+  "word": "attendant",
+  "meaning": "안내원, 수행원, 종업원",
+  "norm": "attendant"
+ },
+ {
+  "word": "subscription",
+  "meaning": "구독료, 구독, 가입",
+  "norm": "subscription"
+ },
+ {
+  "word": "convenient",
+  "meaning": "편리한, 간편한",
+  "norm": "convenient"
+ },
+ {
+  "word": "manual",
+  "meaning": "설명서, 안내서, 수동의",
+  "norm": "manual"
+ },
+ {
+  "word": "clue",
+  "meaning": "단서, 힌트",
+  "norm": "clue"
+ },
+ {
+  "word": "garage",
+  "meaning": "차고, 정비소",
+  "norm": "garage"
+ },
+ {
+  "word": "oval",
+  "meaning": "타원형, 타원형의",
+  "norm": "oval"
+ },
+ {
+  "word": "inventory",
+  "meaning": "재고 목록, 재고, 물품 목록",
+  "norm": "inventory"
+ },
+ {
+  "word": "outdoor",
+  "meaning": "야외의, 실외의",
+  "norm": "outdoor"
+ },
+ {
+  "word": "suitcase",
+  "meaning": "여행 가방",
+  "norm": "suitcase"
+ },
+ {
+  "word": "occupation",
+  "meaning": "직업, 점유",
+  "norm": "occupation"
+ },
+ {
+  "word": "contradict",
+  "meaning": "반박하다, 모순되다",
+  "norm": "contradict"
+ },
+ {
+  "word": "umbrella",
+  "meaning": "우산, 포괄 조직",
+  "norm": "umbrella"
+ },
+ {
+  "word": "inference",
+  "meaning": "추론, 추리",
+  "norm": "inference"
+ },
+ {
+  "word": "cellphone",
+  "meaning": "휴대폰, 휴대 전화",
+  "norm": "cellphone"
+ },
+ {
+  "word": "compact",
+  "meaning": "소형의, 간편한, 촘촘한",
+  "norm": "compact"
+ },
+ {
+  "word": "merchandise",
+  "meaning": "상품, 물품",
+  "norm": "merchandise"
+ },
+ {
+  "word": "receptionist",
+  "meaning": "접수원, 안내원",
+  "norm": "receptionist"
+ },
+ {
+  "word": "dentist",
+  "meaning": "치과 의사",
+  "norm": "dentist"
+ },
+ {
+  "word": "identification",
+  "meaning": "신분증, 신원 확인, 식별",
+  "norm": "identification"
+ },
+ {
+  "word": "coupon",
+  "meaning": "쿠폰, 할인권",
+  "norm": "coupon"
+ },
+ {
+  "word": "depart",
+  "meaning": "출발하다, 떠나다",
+  "norm": "depart"
+ },
+ {
+  "word": "reschedule",
+  "meaning": "일정을 변경하다, 연기하다",
+  "norm": "reschedule"
+ },
+ {
+  "word": "tactic",
+  "meaning": "전술, 전략, 작전",
+  "norm": "tactic"
+ },
+ {
+  "word": "renovation",
+  "meaning": "보수, 개조, 수리",
+  "norm": "renovation"
+ },
+ {
+  "word": "upgrade",
+  "meaning": "개선하다, 업그레이드하다",
+  "norm": "upgrade"
+ },
+ {
+  "word": "precede",
+  "meaning": "앞서다, 선행하다",
+  "norm": "precede"
+ },
+ {
+  "word": "replacement",
+  "meaning": "교체, 대체, 후임자",
+  "norm": "replacement"
+ },
+ {
+  "word": "dine",
+  "meaning": "식사하다, 저녁을 먹다",
+  "norm": "dine"
+ },
+ {
+  "word": "passport",
+  "meaning": "여권",
+  "norm": "passport"
+ },
+ {
+  "word": "coworker",
+  "meaning": "동료, 직장 동료",
+  "norm": "coworker"
+ },
+ {
+  "word": "upcoming",
+  "meaning": "다가오는, 곧 있을",
+  "norm": "upcoming"
+ },
+ {
+  "word": "cabinet",
+  "meaning": "보관장, 캐비닛, 내각",
+  "norm": "cabinet"
+ },
+ {
+  "word": "appliance",
+  "meaning": "가전제품, 기기",
+  "norm": "appliance"
+ },
+ {
+  "word": "explanatory",
+  "meaning": "설명적인, 설명하는",
+  "norm": "explanatory"
+ },
+ {
+  "word": "instructor",
+  "meaning": "강사, 교사",
+  "norm": "instructor"
+ },
+ {
+  "word": "keyboard",
+  "meaning": "키보드, 건반",
+  "norm": "keyboard"
+ },
+ {
+  "word": "media",
+  "meaning": "매체, 언론, 미디어",
+  "norm": "media"
+ },
+ {
+  "word": "supermarket",
+  "meaning": "슈퍼마켓",
+  "norm": "supermarket"
+ },
+ {
+  "word": "valid",
+  "meaning": "타당한, 유효한",
+  "norm": "valid"
+ },
+ {
+  "word": "admission",
+  "meaning": "입장, 입학, 입장료",
+  "norm": "admission"
+ },
+ {
+  "word": "laptop",
+  "meaning": "노트북, 휴대용 컴퓨터",
+  "norm": "laptop"
+ },
+ {
+  "word": "underline",
+  "meaning": "강조하다, 밑줄을 긋다",
+  "norm": "underline"
+ },
+ {
+  "word": "electrical",
+  "meaning": "전기의, 전기적인",
+  "norm": "electrical"
+ },
+ {
+  "word": "airplane",
+  "meaning": "비행기",
+  "norm": "airplane"
+ },
+ {
+  "word": "assignment",
+  "meaning": "과제, 업무, 배정",
+  "norm": "assignment"
+ },
+ {
+  "word": "exit",
+  "meaning": "나가다, 퇴장하다, 출구",
+  "norm": "exit"
+ },
+ {
+  "word": "attendee",
+  "meaning": "참석자",
+  "norm": "attendee"
+ },
+ {
+  "word": "cruise",
+  "meaning": "유람선 여행, 크루즈",
+  "norm": "cruise"
+ },
+ {
+  "word": "birthday",
+  "meaning": "생일",
+  "norm": "birthday"
+ },
+ {
+  "word": "cafe",
+  "meaning": "카페",
+  "norm": "cafe"
+ },
+ {
+  "word": "comprehension",
+  "meaning": "이해, 이해력",
+  "norm": "comprehension"
+ },
+ {
+  "word": "mall",
+  "meaning": "쇼핑몰",
+  "norm": "mall"
+ },
+ {
+  "word": "medication",
+  "meaning": "약, 약물, 투약",
+  "norm": "medication"
+ },
+ {
+  "word": "recycle",
+  "meaning": "재활용하다",
+  "norm": "recycle"
+ },
+ {
+  "word": "renew",
+  "meaning": "갱신하다, 재개하다, 새롭게 하다",
+  "norm": "renew"
+ },
+ {
+  "word": "tenant",
+  "meaning": "세입자, 임차인",
+  "norm": "tenant"
+ },
+ {
+  "word": "sandwich",
+  "meaning": "샌드위치",
+  "norm": "sandwich"
+ },
+ {
+  "word": "departure",
+  "meaning": "출발, 떠남",
+  "norm": "departure"
+ },
+ {
+  "word": "mini",
+  "meaning": "소형의, 미니",
+  "norm": "mini"
+ },
+ {
+  "word": "fitness",
+  "meaning": "건강, 신체 단련, 적합성",
+  "norm": "fitness"
+ },
+ {
+  "word": "inconvenience",
+  "meaning": "불편, 폐",
+  "norm": "inconvenience"
+ },
+ {
+  "word": "banquet",
+  "meaning": "연회, 만찬",
+  "norm": "banquet"
+ },
+ {
+  "word": "closet",
+  "meaning": "벽장, 옷장",
+  "norm": "closet"
+ },
+ {
+  "word": "unreal",
+  "meaning": "비현실적인, 가짜의",
+  "norm": "unreal"
+ },
+ {
+  "word": "distractor",
+  "meaning": "오답 선택지",
+  "norm": "distractor"
+ },
+ {
+  "word": "expire",
+  "meaning": "만료되다, 끝나다",
+  "norm": "expire"
+ },
+ {
+  "word": "folder",
+  "meaning": "서류철, 폴더",
+  "norm": "folder"
+ },
+ {
+  "word": "photocopy",
+  "meaning": "복사본, 사본, 복사하다",
+  "norm": "photocopy"
+ },
+ {
+  "word": "renovate",
+  "meaning": "개조하다, 보수하다",
+  "norm": "renovate"
+ },
+ {
+  "word": "sunny",
+  "meaning": "화창한, 맑은",
+  "norm": "sunny"
+ },
+ {
+  "word": "calendar",
+  "meaning": "달력, 일정표",
+  "norm": "calendar"
+ },
+ {
+  "word": "donation",
+  "meaning": "기부금, 기부",
+  "norm": "donation"
+ },
+ {
+  "word": "feedback",
+  "meaning": "의견, 피드백, 반응",
+  "norm": "feedback"
+ },
+ {
+  "word": "shortly",
+  "meaning": "곧, 즉시, 간단히",
+  "norm": "shortly"
+ },
+ {
+  "word": "snack",
+  "meaning": "간식, 간단한 식사",
+  "norm": "snack"
+ },
+ {
+  "word": "warehouse",
+  "meaning": "창고",
+  "norm": "warehouse"
+ },
+ {
+  "word": "copier",
+  "meaning": "복사기, 모방자",
+  "norm": "copier"
+ },
+ {
+  "word": "provider",
+  "meaning": "제공자, 공급업체",
+  "norm": "provider"
+ },
+ {
+  "word": "beverage",
+  "meaning": "음료",
+  "norm": "beverage"
+ },
+ {
+  "word": "hungry",
+  "meaning": "배고픈",
+  "norm": "hungry"
+ },
+ {
+  "word": "inspection",
+  "meaning": "점검, 검사, 사찰",
+  "norm": "inspection"
+ },
+ {
+  "word": "recipient",
+  "meaning": "수령인, 받는 사람",
+  "norm": "recipient"
+ },
+ {
+  "word": "aisle",
+  "meaning": "통로",
+  "norm": "aisle"
+ },
+ {
+  "word": "inspect",
+  "meaning": "점검하다, 검사하다",
+  "norm": "inspect"
+ },
+ {
+  "word": "mechanic",
+  "meaning": "정비공, 기계공",
+  "norm": "mechanic"
+ },
+ {
+  "word": "merger",
+  "meaning": "합병",
+  "norm": "merger"
+ },
+ {
+  "word": "soccer",
+  "meaning": "축구",
+  "norm": "soccer"
+ },
+ {
+  "word": "sweater",
+  "meaning": "스웨터",
+  "norm": "sweater"
+ },
+ {
+  "word": "ingredient",
+  "meaning": "재료, 성분, 요소",
+  "norm": "ingredient"
+ },
+ {
+  "word": "rewrite",
+  "meaning": "다시 쓰다, 고쳐 쓰다",
+  "norm": "rewrite"
+ },
+ {
+  "word": "itinerary",
+  "meaning": "여행 일정표, 일정",
+  "norm": "itinerary"
+ },
+ {
+  "word": "workplace",
+  "meaning": "직장, 일터",
+  "norm": "workplace"
+ },
+ {
+  "word": "architect",
+  "meaning": "건축가",
+  "norm": "architect"
+ },
+ {
+  "word": "convenience",
+  "meaning": "편리, 편의",
+  "norm": "convenience"
+ },
+ {
+  "word": "eligible",
+  "meaning": "자격이 있는, 적격의",
+  "norm": "eligible"
+ },
+ {
+  "word": "indoor",
+  "meaning": "실내의",
+  "norm": "indoor"
+ },
+ {
+  "word": "baggage",
+  "meaning": "수하물, 짐",
+  "norm": "baggage"
+ },
+ {
+  "word": "dial",
+  "meaning": "전화를 걸다, 다이얼",
+  "norm": "dial"
+ },
+ {
+  "word": "container",
+  "meaning": "용기, 그릇, 컨테이너",
+  "norm": "container"
+ },
+ {
+  "word": "drawer",
+  "meaning": "서랍",
+  "norm": "drawer"
+ },
+ {
+  "word": "lab",
+  "meaning": "실험실, 연구소",
+  "norm": "lab"
+ },
+ {
+  "word": "submission",
+  "meaning": "제출, 제출물",
+  "norm": "submission"
+ },
+ {
+  "word": "bulletin",
+  "meaning": "공지, 뉴스 속보, 회보",
+  "norm": "bulletin"
+ },
+ {
+  "word": "certificate",
+  "meaning": "증명서, 자격증",
+  "norm": "certificate"
+ },
+ {
+  "word": "gym",
+  "meaning": "체육관, 헬스장",
+  "norm": "gym"
+ },
+ {
+  "word": "highway",
+  "meaning": "고속도로, 간선 도로",
+  "norm": "highway"
+ },
+ {
+  "word": "respondent",
+  "meaning": "응답자",
+  "norm": "respondent"
+ },
+ {
+  "word": "jewelry",
+  "meaning": "보석류, 장신구",
+  "norm": "jewelry"
+ },
+ {
+  "word": "overtime",
+  "meaning": "초과 근무, 시간 외 근무",
+  "norm": "overtime"
+ },
+ {
+  "word": "battery",
+  "meaning": "배터리, 건전지",
+  "norm": "battery"
+ },
+ {
+  "word": "donate",
+  "meaning": "기부하다, 기증하다",
+  "norm": "donate"
+ },
+ {
+  "word": "outstanding",
+  "meaning": "뛰어난, 미지불된, 미해결된",
+  "norm": "outstanding"
+ },
+ {
+  "word": "skim",
+  "meaning": "훑어보다, 걷어내다",
+  "norm": "skim"
+ },
+ {
+  "word": "briefcase",
+  "meaning": "서류 가방",
+  "norm": "briefcase"
+ },
+ {
+  "word": "dessert",
+  "meaning": "디저트, 후식",
+  "norm": "dessert"
+ },
+ {
+  "word": "innovative",
+  "meaning": "혁신적인, 창의적인",
+  "norm": "innovative"
+ },
+ {
+  "word": "inquire",
+  "meaning": "문의하다, 묻다",
+  "norm": "inquire"
+ },
+ {
+  "word": "overnight",
+  "meaning": "밤새, 하룻밤 사이에, 1박의",
+  "norm": "overnight"
+ },
+ {
+  "word": "venue",
+  "meaning": "장소, 개최지",
+  "norm": "venue"
+ },
+ {
+  "word": "commuter",
+  "meaning": "통근자",
+  "norm": "commuter"
+ },
+ {
+  "word": "logo",
+  "meaning": "로고, 상징",
+  "norm": "logo"
+ },
+ {
+  "word": "newsletter",
+  "meaning": "소식지, 회보",
+  "norm": "newsletter"
+ },
+ {
+  "word": "advisor",
+  "meaning": "고문, 조언자, 자문 위원",
+  "norm": "advisor"
+ },
+ {
+  "word": "cartridge",
+  "meaning": "카트리지",
+  "norm": "cartridge"
+ },
+ {
+  "word": "cloudy",
+  "meaning": "흐린, 구름 낀",
+  "norm": "cloudy"
+ },
+ {
+  "word": "photographer",
+  "meaning": "사진작가, 사진사",
+  "norm": "photographer"
+ },
+ {
+  "word": "shopper",
+  "meaning": "쇼핑객, 구매자",
+  "norm": "shopper"
+ },
+ {
+  "word": "tag",
+  "meaning": "꼬리표, 태그, 라벨",
+  "norm": "tag"
+ },
+ {
+  "word": "announcer",
+  "meaning": "아나운서, 발표자",
+  "norm": "announcer"
+ },
+ {
+  "word": "aspect",
+  "meaning": "측면, 양상",
+  "norm": "aspect"
+ },
+ {
+  "word": "audit",
+  "meaning": "회계 감사하다, 감사하다, 감사",
+  "norm": "audit"
+ },
+ {
+  "word": "contractor",
+  "meaning": "도급업자, 건축업자, 계약자",
+  "norm": "contractor"
+ },
+ {
+  "word": "download",
+  "meaning": "내려받다, 다운로드하다",
+  "norm": "download"
+ },
+ {
+  "word": "password",
+  "meaning": "비밀번호, 암호",
+  "norm": "password"
+ },
+ {
+  "word": "prohibit",
+  "meaning": "금지하다",
+  "norm": "prohibit"
+ },
+ {
+  "word": "stadium",
+  "meaning": "경기장",
+  "norm": "stadium"
+ },
+ {
+  "word": "terminal",
+  "meaning": "터미널, 종착역, 단말기",
+  "norm": "terminal"
+ },
+ {
+  "word": "weekday",
+  "meaning": "평일",
+  "norm": "weekday"
+ },
+ {
+  "word": "bonus",
+  "meaning": "보너스, 상여금, 덤",
+  "norm": "bonus"
+ },
+ {
+  "word": "cart",
+  "meaning": "카트, 수레",
+  "norm": "cart"
+ },
+ {
+  "word": "delicious",
+  "meaning": "맛있는",
+  "norm": "delicious"
+ },
+ {
+  "word": "ink",
+  "meaning": "잉크",
+  "norm": "ink"
+ },
+ {
+  "word": "supervise",
+  "meaning": "감독하다, 관리하다",
+  "norm": "supervise"
+ },
+ {
+  "word": "waitress",
+  "meaning": "여종업원, 웨이트리스",
+  "norm": "waitress"
+ },
+ {
+  "word": "cleaner",
+  "meaning": "청소부, 세제, 청소기",
+  "norm": "cleaner"
+ },
+ {
+  "word": "developer",
+  "meaning": "개발업자, 개발자",
+  "norm": "developer"
+ },
+ {
+  "word": "headquarter",
+  "meaning": "본사, 본부",
+  "norm": "headquarter"
+ },
+ {
+  "word": "shuttle",
+  "meaning": "왕복하다, 셔틀",
+  "norm": "shuttle"
+ },
+ {
+  "word": "stationery",
+  "meaning": "문구류, 문방구",
+  "norm": "stationery"
+ },
+ {
+  "word": "subscribe",
+  "meaning": "구독하다, 가입하다",
+  "norm": "subscribe"
+ },
+ {
+  "word": "alike",
+  "meaning": "비슷한, 똑같이",
+  "norm": "alike"
+ },
+ {
+  "word": "flavor",
+  "meaning": "맛, 풍미",
+  "norm": "flavor"
+ },
+ {
+  "word": "picnic",
+  "meaning": "소풍, 피크닉",
+  "norm": "picnic"
+ },
+ {
+  "word": "recipe",
+  "meaning": "조리법, 요리법, 비결",
+  "norm": "recipe"
+ },
+ {
+  "word": "refreshment",
+  "meaning": "다과, 간식, 원기 회복",
+  "norm": "refreshment"
+ },
+ {
+  "word": "administrative",
+  "meaning": "행정의, 관리의",
+  "norm": "administrative"
+ },
+ {
+  "word": "authorize",
+  "meaning": "승인하다, 권한을 주다, 허가하다",
+  "norm": "authorize"
+ },
+ {
+  "word": "commonly",
+  "meaning": "흔히, 일반적으로, 보통",
+  "norm": "commonly"
+ },
+ {
+  "word": "distribution",
+  "meaning": "유통, 배포, 분배",
+  "norm": "distribution"
+ },
+ {
+  "word": "sofa",
+  "meaning": "소파",
+  "norm": "sofa"
+ },
+ {
+  "word": "accommodate",
+  "meaning": "편의를 제공하다, 수용하다, 숙박시키다",
+  "norm": "accommodate"
+ },
+ {
+  "word": "affordable",
+  "meaning": "저렴한, 감당할 수 있는",
+  "norm": "affordable"
+ },
+ {
+  "word": "annoy",
+  "meaning": "짜증나게 하다, 귀찮게 하다",
+  "norm": "annoy"
+ },
+ {
+  "word": "commute",
+  "meaning": "통근하다, 출퇴근하다",
+  "norm": "commute"
+ },
+ {
+  "word": "coordinate",
+  "meaning": "조정하다, 조직하다, 편성하다",
+  "norm": "coordinate"
+ },
+ {
+  "word": "paperwork",
+  "meaning": "서류 작업, 문서 업무",
+  "norm": "paperwork"
+ },
+ {
+  "word": "quit",
+  "meaning": "그만두다, 중단하다",
+  "norm": "quit"
+ },
+ {
+  "word": "authority",
+  "meaning": "권한, 당국, 권위",
+  "norm": "authority"
+ },
+ {
+  "word": "flu",
+  "meaning": "독감",
+  "norm": "flu"
+ },
+ {
+  "word": "captain",
+  "meaning": "선장, 기장, 주장",
+  "norm": "captain"
+ },
+ {
+  "word": "installation",
+  "meaning": "설치, 장치",
+  "norm": "installation"
+ },
+ {
+  "word": "trainer",
+  "meaning": "트레이너, 교관, 훈련사",
+  "norm": "trainer"
+ },
+ {
+  "word": "availability",
+  "meaning": "이용 가능성, 가용성",
+  "norm": "availability"
+ },
+ {
+  "word": "bargain",
+  "meaning": "싼 물건, 특가품, 흥정하다",
+  "norm": "bargain"
+ },
+ {
+  "word": "complimentary",
+  "meaning": "무료의, 칭찬하는",
+  "norm": "complimentary"
+ },
+ {
+  "word": "hike",
+  "meaning": "하이킹하다, 등산하다, 인상",
+  "norm": "hike"
+ },
+ {
+  "word": "midnight",
+  "meaning": "자정, 한밤중",
+  "norm": "midnight"
+ },
+ {
+  "word": "productivity",
+  "meaning": "생산성",
+  "norm": "productivity"
+ },
+ {
+  "word": "rainy",
+  "meaning": "비가 오는, 비 내리는",
+  "norm": "rainy"
+ },
+ {
+  "word": "relocate",
+  "meaning": "이전하다, 이전시키다",
+  "norm": "relocate"
+ },
+ {
+  "word": "trainee",
+  "meaning": "수습 직원, 연수생",
+  "norm": "trainee"
+ },
+ {
+  "word": "transaction",
+  "meaning": "거래, 처리",
+  "norm": "transaction"
+ },
+ {
+  "word": "unhappy",
+  "meaning": "불행한, 불만스러운",
+  "norm": "unhappy"
+ },
+ {
+  "word": "verify",
+  "meaning": "확인하다, 검증하다",
+  "norm": "verify"
+ },
+ {
+  "word": "automobile",
+  "meaning": "자동차",
+  "norm": "automobile"
+ },
+ {
+  "word": "courier",
+  "meaning": "택배 기사, 배달원, 택배 회사",
+  "norm": "courier"
+ },
+ {
+  "word": "incomplete",
+  "meaning": "미완성의, 불완전한",
+  "norm": "incomplete"
+ },
+ {
+  "word": "questionnaire",
+  "meaning": "설문지",
+  "norm": "questionnaire"
+ },
+ {
+  "word": "baseball",
+  "meaning": "야구",
+  "norm": "baseball"
+ },
+ {
+  "word": "dock",
+  "meaning": "부두, 선창, 정박하다",
+  "norm": "dock"
+ },
+ {
+  "word": "lamp",
+  "meaning": "등, 램프, 전등",
+  "norm": "lamp"
+ },
+ {
+  "word": "lately",
+  "meaning": "최근에, 요즘",
+  "norm": "lately"
+ },
+ {
+  "word": "machinery",
+  "meaning": "기계류, 기계 장치",
+  "norm": "machinery"
+ },
+ {
+  "word": "presenter",
+  "meaning": "발표자, 진행자",
+  "norm": "presenter"
+ },
+ {
+  "word": "signature",
+  "meaning": "서명",
+  "norm": "signature"
+ },
+ {
+  "word": "worldwide",
+  "meaning": "전 세계적인, 세계적으로",
+  "norm": "worldwide"
+ },
+ {
+  "word": "carrier",
+  "meaning": "운반인, 운송 회사, 통신사",
+  "norm": "carrier"
+ },
+ {
+  "word": "designate",
+  "meaning": "지정하다, 지명하다",
+  "norm": "designate"
+ },
+ {
+  "word": "exclusive",
+  "meaning": "독점적인, 전용의, 배타적인",
+  "norm": "exclusive"
+ },
+ {
+  "word": "grocery",
+  "meaning": "식료품점, 식료품",
+  "norm": "grocery"
+ },
+ {
+  "word": "homework",
+  "meaning": "숙제",
+  "norm": "homework"
+ },
+ {
+  "word": "memorandum",
+  "meaning": "회람, 메모, 비망록",
+  "norm": "memorandum"
+ },
+ {
+  "word": "photocopier",
+  "meaning": "복사기",
+  "norm": "photocopier"
+ },
+ {
+  "word": "suite",
+  "meaning": "스위트룸, 한 벌",
+  "norm": "suite"
+ },
+ {
+  "word": "bookstore",
+  "meaning": "서점",
+  "norm": "bookstore"
+ },
+ {
+  "word": "cater",
+  "meaning": "음식을 공급하다, 출장 요리하다, 충족시키다",
+  "norm": "cater"
+ },
+ {
+  "word": "dental",
+  "meaning": "치과의, 치아의",
+  "norm": "dental"
+ },
+ {
+  "word": "duration",
+  "meaning": "기간, 지속 기간",
+  "norm": "duration"
+ },
+ {
+  "word": "lounge",
+  "meaning": "휴게실, 라운지",
+  "norm": "lounge"
+ },
+ {
+  "word": "painter",
+  "meaning": "화가, 페인트공",
+  "norm": "painter"
+ },
+ {
+  "word": "patron",
+  "meaning": "후원자, 고객, 단골손님",
+  "norm": "patron"
+ },
+ {
+  "word": "prescription",
+  "meaning": "처방전, 처방",
+  "norm": "prescription"
+ },
+ {
+  "word": "productive",
+  "meaning": "생산적인, 유익한",
+  "norm": "productive"
+ },
+ {
+  "word": "salad",
+  "meaning": "샐러드",
+  "norm": "salad"
+ },
+ {
+  "word": "stack",
+  "meaning": "더미, 쌓다",
+  "norm": "stack"
+ },
+ {
+  "word": "delegate",
+  "meaning": "위임하다, 대표자",
+  "norm": "delegate"
+ },
+ {
+  "word": "salesperson",
+  "meaning": "판매원, 영업 사원",
+  "norm": "salesperson"
+ },
+ {
+  "word": "calculator",
+  "meaning": "계산기",
+  "norm": "calculator"
+ },
+ {
+  "word": "completion",
+  "meaning": "완료, 완성",
+  "norm": "completion"
+ },
+ {
+  "word": "defect",
+  "meaning": "결함, 하자",
+  "norm": "defect"
+ },
+ {
+  "word": "garbage",
+  "meaning": "쓰레기",
+  "norm": "garbage"
+ },
+ {
+  "word": "omit",
+  "meaning": "생략하다, 빠뜨리다",
+  "norm": "omit"
+ },
+ {
+  "word": "spite",
+  "meaning": "악의, 앙심",
+  "norm": "spite"
+ },
+ {
+  "word": "bathroom",
+  "meaning": "욕실, 화장실",
+  "norm": "bathroom"
+ },
+ {
+  "word": "cab",
+  "meaning": "택시",
+  "norm": "cab"
+ },
+ {
+  "word": "correspondence",
+  "meaning": "서신, 편지 왕래, 일치",
+  "norm": "correspondence"
+ },
+ {
+  "word": "ladder",
+  "meaning": "사다리",
+  "norm": "ladder"
+ },
+ {
+  "word": "photography",
+  "meaning": "사진술, 사진 촬영",
+  "norm": "photography"
+ },
+ {
+  "word": "sculpture",
+  "meaning": "조각품, 조각",
+  "norm": "sculpture"
+ },
+ {
+  "word": "anniversary",
+  "meaning": "기념일",
+  "norm": "anniversary"
+ },
+ {
+  "word": "buffet",
+  "meaning": "뷔페",
+  "norm": "buffet"
+ },
+ {
+  "word": "defective",
+  "meaning": "결함이 있는, 불량의",
+  "norm": "defective"
+ },
+ {
+  "word": "ice cream",
+  "meaning": "아이스크림",
+  "norm": "ice cream"
+ },
+ {
+  "word": "leak",
+  "meaning": "새다, 누출하다, 누설하다",
+  "norm": "leak"
+ },
+ {
+  "word": "occupancy",
+  "meaning": "점유, 거주, 사용",
+  "norm": "occupancy"
+ },
+ {
+  "word": "proficiency",
+  "meaning": "숙련도, 능숙함",
+  "norm": "proficiency"
+ },
+ {
+  "word": "renewal",
+  "meaning": "갱신, 재개",
+  "norm": "renewal"
+ },
+ {
+  "word": "annually",
+  "meaning": "매년, 해마다",
+  "norm": "annually"
+ },
+ {
+  "word": "basketball",
+  "meaning": "농구",
+  "norm": "basketball"
+ },
+ {
+  "word": "delete",
+  "meaning": "삭제하다, 지우다",
+  "norm": "delete"
+ },
+ {
+  "word": "illogical",
+  "meaning": "비논리적인",
+  "norm": "illogical"
+ },
+ {
+  "word": "pet",
+  "meaning": "애완동물, 반려동물",
+  "norm": "pet"
+ },
+ {
+  "word": "textbook",
+  "meaning": "교과서",
+  "norm": "textbook"
+ },
+ {
+  "word": "accurately",
+  "meaning": "정확하게",
+  "norm": "accurately"
+ },
+ {
+  "word": "cabin",
+  "meaning": "오두막, 객실, 선실",
+  "norm": "cabin"
+ },
+ {
+  "word": "conductor",
+  "meaning": "지휘자, 안내원, 차장",
+  "norm": "conductor"
+ },
+ {
+  "word": "inspector",
+  "meaning": "검사관, 감독관, 경위",
+  "norm": "inspector"
+ },
+ {
+  "word": "intern",
+  "meaning": "인턴, 실습생, 수습 사원",
+  "norm": "intern"
+ },
+ {
+  "word": "semester",
+  "meaning": "학기",
+  "norm": "semester"
+ },
+ {
+  "word": "confirmation",
+  "meaning": "확인, 확정",
+  "norm": "confirmation"
+ },
+ {
+  "word": "congratulation",
+  "meaning": "축하",
+  "norm": "congratulation"
+ },
+ {
+  "word": "expertise",
+  "meaning": "전문 지식, 전문 기술",
+  "norm": "expertise"
+ },
+ {
+  "word": "graph",
+  "meaning": "그래프, 도표",
+  "norm": "graph"
+ },
+ {
+  "word": "taker",
+  "meaning": "응시자, 받는 사람",
+  "norm": "taker"
+ },
+ {
+  "word": "utility",
+  "meaning": "유용성, 공공 서비스, 공과금",
+  "norm": "utility"
+ },
+ {
+  "word": "voucher",
+  "meaning": "상품권, 할인권, 쿠폰",
+  "norm": "voucher"
+ },
+ {
+  "word": "banker",
+  "meaning": "은행원, 은행가",
+  "norm": "banker"
+ },
+ {
+  "word": "behalf",
+  "meaning": "대신, 대리, 이익",
+  "norm": "behalf"
+ },
+ {
+  "word": "minimize",
+  "meaning": "최소화하다, 줄이다",
+  "norm": "minimize"
+ },
+ {
+  "word": "optional",
+  "meaning": "선택적인, 선택의",
+  "norm": "optional"
+ },
+ {
+  "word": "paycheck",
+  "meaning": "급여 명세서, 급료, 월급",
+  "norm": "paycheck"
+ },
+ {
+  "word": "polite",
+  "meaning": "공손한, 예의 바른",
+  "norm": "polite"
+ },
+ {
+  "word": "protective",
+  "meaning": "보호하는, 보호용의",
+  "norm": "protective"
+ },
+ {
+  "word": "seller",
+  "meaning": "판매자, 판매인",
+  "norm": "seller"
+ },
+ {
+  "word": "sidewalk",
+  "meaning": "인도, 보도",
+  "norm": "sidewalk"
+ },
+ {
+  "word": "sightsee",
+  "meaning": "관광하다, 구경하다",
+  "norm": "sightsee"
+ },
+ {
+  "word": "soup",
+  "meaning": "수프, 국",
+  "norm": "soup"
+ },
+ {
+  "word": "transit",
+  "meaning": "수송, 운송, 대중교통",
+  "norm": "transit"
+ },
+ {
+  "word": "wallet",
+  "meaning": "지갑",
+  "norm": "wallet"
+ },
+ {
+  "word": "cashier",
+  "meaning": "계산원, 출납원",
+  "norm": "cashier"
+ },
+ {
+  "word": "drill",
+  "meaning": "구멍을 뚫다, 드릴로 뚫다, 훈련하다",
+  "norm": "drill"
+ },
+ {
+  "word": "fountain",
+  "meaning": "분수",
+  "norm": "fountain"
+ },
+ {
+  "word": "juice",
+  "meaning": "주스, 즙",
+  "norm": "juice"
+ },
+ {
+  "word": "lane",
+  "meaning": "좁은 길, 차선, 골목",
+  "norm": "lane"
+ },
+ {
+  "word": "popularity",
+  "meaning": "인기",
+  "norm": "popularity"
+ },
+ {
+  "word": "poster",
+  "meaning": "포스터, 벽보",
+  "norm": "poster"
+ },
+ {
+  "word": "promptly",
+  "meaning": "즉시, 신속하게, 정각에",
+  "norm": "promptly"
+ },
+ {
+  "word": "retailer",
+  "meaning": "소매업체, 소매상",
+  "norm": "retailer"
+ },
+ {
+  "word": "vacancy",
+  "meaning": "공석, 빈자리, 빈 방",
+  "norm": "vacancy"
+ },
+ {
+  "word": "bench",
+  "meaning": "벤치, 긴 의자",
+  "norm": "bench"
+ },
+ {
+  "word": "cumulative",
+  "meaning": "누적된, 누적의",
+  "norm": "cumulative"
+ },
+ {
+  "word": "directory",
+  "meaning": "안내 책자, 주소록, 전화번호부",
+  "norm": "directory"
+ },
+ {
+  "word": "disposal",
+  "meaning": "처리, 처분, 폐기",
+  "norm": "disposal"
+ },
+ {
+  "word": "housekeeper",
+  "meaning": "가정부, 객실 청소원",
+  "norm": "housekeeper"
+ },
+ {
+  "word": "internship",
+  "meaning": "인턴십, 인턴 근무",
+  "norm": "internship"
+ },
+ {
+  "word": "knowledgeable",
+  "meaning": "박식한, 많이 아는",
+  "norm": "knowledgeable"
+ },
+ {
+  "word": "organizer",
+  "meaning": "주최자, 기획자, 조직자",
+  "norm": "organizer"
+ },
+ {
+  "word": "overdue",
+  "meaning": "기한이 지난, 연체된",
+  "norm": "overdue"
+ },
+ {
+  "word": "prediction",
+  "meaning": "예측, 예상",
+  "norm": "prediction"
+ },
+ {
+  "word": "subscriber",
+  "meaning": "구독자, 가입자",
+  "norm": "subscriber"
+ },
+ {
+  "word": "booklet",
+  "meaning": "소책자",
+  "norm": "booklet"
+ },
+ {
+  "word": "conditioner",
+  "meaning": "린스, 컨디셔너",
+  "norm": "conditioner"
+ },
+ {
+  "word": "enroll",
+  "meaning": "등록하다, 가입하다",
+  "norm": "enroll"
+ },
+ {
+  "word": "frustrate",
+  "meaning": "좌절시키다, 실망시키다",
+  "norm": "frustrate"
+ },
+ {
+  "word": "garment",
+  "meaning": "의복, 옷",
+  "norm": "garment"
+ },
+ {
+  "word": "orientation",
+  "meaning": "오리엔테이션, 예비 교육",
+  "norm": "orientation"
+ },
+ {
+  "word": "outlet",
+  "meaning": "할인점, 아울렛, 콘센트",
+  "norm": "outlet"
+ },
+ {
+  "word": "packet",
+  "meaning": "꾸러미, 소포, 한 갑",
+  "norm": "packet"
+ },
+ {
+  "word": "plumber",
+  "meaning": "배관공",
+  "norm": "plumber"
+ },
+ {
+  "word": "specification",
+  "meaning": "사양, 명세서, 세부 사항",
+  "norm": "specification"
+ },
+ {
+  "word": "auto",
+  "meaning": "차, 자가용",
+  "norm": "auto"
+ },
+ {
+  "word": "decorate",
+  "meaning": "장식하다, 꾸미다",
+  "norm": "decorate"
+ },
+ {
+  "word": "deduction",
+  "meaning": "공제, 차감",
+  "norm": "deduction"
+ },
+ {
+  "word": "definite",
+  "meaning": "확실한, 명확한",
+  "norm": "definite"
+ },
+ {
+  "word": "economical",
+  "meaning": "경제적인, 알뜰한",
+  "norm": "economical"
+ },
+ {
+  "word": "efficiently",
+  "meaning": "효율적으로, 능률적으로",
+  "norm": "efficiently"
+ },
+ {
+  "word": "flyer",
+  "meaning": "전단지, 광고지",
+  "norm": "flyer"
+ },
+ {
+  "word": "franchise",
+  "meaning": "가맹점, 프랜차이즈, 독점 판매권",
+  "norm": "franchise"
+ },
+ {
+  "word": "oven",
+  "meaning": "오븐",
+  "norm": "oven"
+ },
+ {
+  "word": "pant",
+  "meaning": "헐떡이다, 숨차다",
+  "norm": "pant"
+ },
+ {
+  "word": "profitable",
+  "meaning": "수익성 있는, 이익이 되는",
+  "norm": "profitable"
+ },
+ {
+  "word": "refrigerator",
+  "meaning": "냉장고",
+  "norm": "refrigerator"
+ },
+ {
+  "word": "reimburse",
+  "meaning": "상환하다, 환급하다, 변제하다",
+  "norm": "reimburse"
+ },
+ {
+  "word": "showroom",
+  "meaning": "전시실, 쇼룸",
+  "norm": "showroom"
+ },
+ {
+  "word": "vegetarian",
+  "meaning": "채식주의자",
+  "norm": "vegetarian"
+ },
+ {
+  "word": "administrator",
+  "meaning": "관리자, 행정관",
+  "norm": "administrator"
+ },
+ {
+  "word": "broker",
+  "meaning": "중개인, 브로커",
+  "norm": "broker"
+ },
+ {
+  "word": "cancellation",
+  "meaning": "취소",
+  "norm": "cancellation"
+ },
+ {
+  "word": "confidential",
+  "meaning": "기밀의, 비밀의",
+  "norm": "confidential"
+ },
+ {
+  "word": "jet",
+  "meaning": "제트기, 비행기",
+  "norm": "jet"
+ },
+ {
+  "word": "realistic",
+  "meaning": "현실적인, 사실적인",
+  "norm": "realistic"
+ },
+ {
+  "word": "trash",
+  "meaning": "쓰레기, 휴지, 버리다",
+  "norm": "trash"
+ },
+ {
+  "word": "usage",
+  "meaning": "사용, 사용법, 용법",
+  "norm": "usage"
+ },
+ {
+  "word": "windy",
+  "meaning": "바람이 부는, 바람이 센",
+  "norm": "windy"
+ },
+ {
+  "word": "automate",
+  "meaning": "자동화하다",
+  "norm": "automate"
+ },
+ {
+  "word": "ferry",
+  "meaning": "여객선, 페리, 연락선",
+  "norm": "ferry"
+ },
+ {
+  "word": "finalize",
+  "meaning": "마무리하다, 확정하다",
+  "norm": "finalize"
+ },
+ {
+  "word": "incur",
+  "meaning": "발생시키다, 초래하다, 겪다",
+  "norm": "incur"
+ },
+ {
+  "word": "instruct",
+  "meaning": "지시하다, 가르치다",
+  "norm": "instruct"
+ },
+ {
+  "word": "loyal",
+  "meaning": "충실한, 충성스러운",
+  "norm": "loyal"
+ },
+ {
+  "word": "luncheon",
+  "meaning": "오찬, 점심 모임",
+  "norm": "luncheon"
+ },
+ {
+  "word": "microphone",
+  "meaning": "마이크",
+  "norm": "microphone"
+ },
+ {
+  "word": "overview",
+  "meaning": "개요, 개관",
+  "norm": "overview"
+ },
+ {
+  "word": "projector",
+  "meaning": "프로젝터, 영사기",
+  "norm": "projector"
+ },
+ {
+  "word": "shortage",
+  "meaning": "품귀, 부족 사태",
+  "norm": "shortage"
+ },
+ {
+  "word": "spacious",
+  "meaning": "넓은, 널찍한",
+  "norm": "spacious"
+ },
+ {
+  "word": "accomplishment",
+  "meaning": "업적, 성취",
+  "norm": "accomplishment"
+ },
+ {
+  "word": "accustom",
+  "meaning": "익숙하게 하다, 길들이다",
+  "norm": "accustom"
+ },
+ {
+  "word": "clinic",
+  "meaning": "진료소, 병원, 클리닉",
+  "norm": "clinic"
+ },
+ {
+  "word": "desktop",
+  "meaning": "바탕화면, 데스크톱",
+  "norm": "desktop"
+ },
+ {
+  "word": "jog",
+  "meaning": "조깅, 가볍게 달리기",
+  "norm": "jog"
+ },
+ {
+  "word": "leisure",
+  "meaning": "여가, 레저",
+  "norm": "leisure"
+ },
+ {
+  "word": "nap",
+  "meaning": "낮잠",
+  "norm": "nap"
+ },
+ {
+  "word": "reinforce",
+  "meaning": "강화하다, 보강하다",
+  "norm": "reinforce"
+ },
+ {
+  "word": "sender",
+  "meaning": "발송인, 보내는 사람",
+  "norm": "sender"
+ },
+ {
+  "word": "vacuum",
+  "meaning": "진공, 진공청소기",
+  "norm": "vacuum"
+ },
+ {
+  "word": "wireless",
+  "meaning": "무선, 무선의",
+  "norm": "wireless"
+ },
+ {
+  "word": "yearly",
+  "meaning": "매년의, 연간의, 해마다",
+  "norm": "yearly"
+ },
+ {
+  "word": "appreciation",
+  "meaning": "감사, 감상, 인정",
+  "norm": "appreciation"
+ },
+ {
+  "word": "cargo",
+  "meaning": "화물",
+  "norm": "cargo"
+ },
+ {
+  "word": "cooperate",
+  "meaning": "협력하다, 협조하다",
+  "norm": "cooperate"
+ },
+ {
+  "word": "distract",
+  "meaning": "산만하게 하다, 주의를 흩뜨리다",
+  "norm": "distract"
+ },
+ {
+  "word": "dividend",
+  "meaning": "배당금",
+  "norm": "dividend"
+ },
+ {
+  "word": "exemption",
+  "meaning": "면제, 공제",
+  "norm": "exemption"
+ },
+ {
+  "word": "furnish",
+  "meaning": "가구를 비치하다, 제공하다",
+  "norm": "furnish"
+ },
+ {
+  "word": "hourly",
+  "meaning": "매시간의, 시간당",
+  "norm": "hourly"
+ },
+ {
+  "word": "laundry",
+  "meaning": "세탁물, 빨래, 세탁소",
+  "norm": "laundry"
+ },
+ {
+  "word": "mandatory",
+  "meaning": "의무적인, 필수의",
+  "norm": "mandatory"
+ },
+ {
+  "word": "mechanical",
+  "meaning": "기계의, 기계적인",
+  "norm": "mechanical"
+ },
+ {
+  "word": "pharmacy",
+  "meaning": "약국",
+  "norm": "pharmacy"
+ },
+ {
+  "word": "promotional",
+  "meaning": "홍보의, 판촉의",
+  "norm": "promotional"
+ },
+ {
+  "word": "quarterly",
+  "meaning": "분기별의, 분기마다",
+  "norm": "quarterly"
+ },
+ {
+  "word": "residential",
+  "meaning": "주거의, 주택지의",
+  "norm": "residential"
+ },
+ {
+  "word": "scholarship",
+  "meaning": "장학금",
+  "norm": "scholarship"
+ },
+ {
+  "word": "seeker",
+  "meaning": "찾는 사람, 구하는 사람",
+  "norm": "seeker"
+ },
+ {
+  "word": "temporarily",
+  "meaning": "일시적으로, 임시로",
+  "norm": "temporarily"
+ },
+ {
+  "word": "towel",
+  "meaning": "수건, 타월",
+  "norm": "towel"
+ },
+ {
+  "word": "unattended",
+  "meaning": "방치된, 주인 없는",
+  "norm": "unattended"
+ },
+ {
+  "word": "accessible",
+  "meaning": "접근 가능한, 이용 가능한",
+  "norm": "accessible"
+ },
+ {
+  "word": "afterward",
+  "meaning": "그 후에, 나중에",
+  "norm": "afterward"
+ },
+ {
+  "word": "apology",
+  "meaning": "사과, 사죄",
+  "norm": "apology"
+ },
+ {
+  "word": "assemble",
+  "meaning": "모으다, 조립하다, 모이다",
+  "norm": "assemble"
+ },
+ {
+  "word": "automatic",
+  "meaning": "자동의, 자동적인",
+  "norm": "automatic"
+ },
+ {
+  "word": "boardroom",
+  "meaning": "이사회실, 회의실",
+  "norm": "boardroom"
+ },
+ {
+  "word": "carpenter",
+  "meaning": "목수",
+  "norm": "carpenter"
+ },
+ {
+  "word": "caterer",
+  "meaning": "출장 요리사, 음식 공급업자",
+  "norm": "caterer"
+ },
+ {
+  "word": "classify",
+  "meaning": "분류하다",
+  "norm": "classify"
+ },
+ {
+  "word": "consultation",
+  "meaning": "상담, 협의, 진찰",
+  "norm": "consultation"
+ },
+ {
+  "word": "durable",
+  "meaning": "내구성 있는, 튼튼한, 오래가는",
+  "norm": "durable"
+ },
+ {
+  "word": "glove",
+  "meaning": "장갑",
+  "norm": "glove"
+ },
+ {
+  "word": "hardware",
+  "meaning": "철물, 하드웨어, 장비",
+  "norm": "hardware"
+ },
+ {
+  "word": "malfunction",
+  "meaning": "고장, 오작동",
+  "norm": "malfunction"
+ },
+ {
+  "word": "outdated",
+  "meaning": "구식의, 시대에 뒤진",
+  "norm": "outdated"
+ },
+ {
+  "word": "patience",
+  "meaning": "인내, 참을성",
+  "norm": "patience"
+ },
+ {
+  "word": "postcard",
+  "meaning": "엽서",
+  "norm": "postcard"
+ },
+ {
+  "word": "prospective",
+  "meaning": "장래의, 잠재적인, 예비의",
+  "norm": "prospective"
+ },
+ {
+  "word": "revision",
+  "meaning": "수정, 개정",
+  "norm": "revision"
+ },
+ {
+  "word": "strictly",
+  "meaning": "엄격히, 엄밀히",
+  "norm": "strictly"
+ },
+ {
+  "word": "tomato",
+  "meaning": "토마토",
+  "norm": "tomato"
+ },
+ {
+  "word": "tray",
+  "meaning": "쟁반",
+  "norm": "tray"
+ },
+ {
+  "word": "vendor",
+  "meaning": "판매업체, 노점상, 판매자",
+  "norm": "vendor"
+ },
+ {
+  "word": "withdrawal",
+  "meaning": "인출, 철수, 철회",
+  "norm": "withdrawal"
+ },
+ {
+  "word": "anytime",
+  "meaning": "언제든지",
+  "norm": "anytime"
+ },
+ {
+  "word": "badge",
+  "meaning": "명찰, 배지",
+  "norm": "badge"
+ },
+ {
+  "word": "brake",
+  "meaning": "브레이크를 밟다, 제동하다",
+  "norm": "brake"
+ },
+ {
+  "word": "calculation",
+  "meaning": "계산",
+  "norm": "calculation"
+ },
+ {
+  "word": "coordinator",
+  "meaning": "진행자, 조정자, 코디네이터",
+  "norm": "coordinator"
+ },
+ {
+  "word": "costly",
+  "meaning": "비싼, 많은 비용이 드는",
+  "norm": "costly"
+ },
+ {
+  "word": "equip",
+  "meaning": "갖추다, 장비를 갖추다",
+  "norm": "equip"
+ },
+ {
+  "word": "excursion",
+  "meaning": "소풍, 짧은 여행, 견학",
+  "norm": "excursion"
+ },
+ {
+  "word": "graphic",
+  "meaning": "그래픽의, 도표의, 생생한",
+  "norm": "graphic"
+ },
+ {
+  "word": "inexperience",
+  "meaning": "미숙, 경험 부족",
+  "norm": "inexperience"
+ },
+ {
+  "word": "lengthy",
+  "meaning": "긴, 장황한",
+  "norm": "lengthy"
+ },
+ {
+  "word": "librarian",
+  "meaning": "사서",
+  "norm": "librarian"
+ },
+ {
+  "word": "meantime",
+  "meaning": "그동안, 그 사이",
+  "norm": "meantime"
+ },
+ {
+  "word": "merge",
+  "meaning": "합병하다, 합치다",
+  "norm": "merge"
+ },
+ {
+  "word": "performer",
+  "meaning": "공연자, 연기자",
+  "norm": "performer"
+ },
+ {
+  "word": "pharmacist",
+  "meaning": "약사",
+  "norm": "pharmacist"
+ },
+ {
+  "word": "pizza",
+  "meaning": "피자",
+  "norm": "pizza"
+ },
+ {
+  "word": "resignation",
+  "meaning": "사직, 사임, 사직서",
+  "norm": "resignation"
+ },
+ {
+  "word": "reviewer",
+  "meaning": "검토자, 평론가",
+  "norm": "reviewer"
+ },
+ {
+  "word": "terminate",
+  "meaning": "끝내다, 종료하다, 해지하다",
+  "norm": "terminate"
+ },
+ {
+  "word": "translation",
+  "meaning": "번역, 통역",
+  "norm": "translation"
+ },
+ {
+  "word": "unfamiliar",
+  "meaning": "익숙하지 않은, 낯선",
+  "norm": "unfamiliar"
+ },
+ {
+  "word": "actress",
+  "meaning": "여배우",
+  "norm": "actress"
+ },
+ {
+  "word": "adjacent",
+  "meaning": "인접한, 바로 옆의",
+  "norm": "adjacent"
+ },
+ {
+  "word": "alternate",
+  "meaning": "대안, 대체의, 번갈아 하는",
+  "norm": "alternate"
+ },
+ {
+  "word": "congratulate",
+  "meaning": "축하하다",
+  "norm": "congratulate"
+ },
+ {
+  "word": "escort",
+  "meaning": "동행하다, 호위하다, 안내하다",
+  "norm": "escort"
+ },
+ {
+  "word": "inexpensive",
+  "meaning": "저렴한, 비싸지 않은",
+  "norm": "inexpensive"
+ },
+ {
+  "word": "mask",
+  "meaning": "마스크, 가면",
+  "norm": "mask"
+ },
+ {
+  "word": "purchaser",
+  "meaning": "구매자",
+  "norm": "purchaser"
+ },
+ {
+  "word": "purse",
+  "meaning": "지갑, 핸드백",
+  "norm": "purse"
+ },
+ {
+  "word": "realtor",
+  "meaning": "부동산 중개인",
+  "norm": "realtor"
+ },
+ {
+  "word": "rearrange",
+  "meaning": "재배열하다, 재조정하다",
+  "norm": "rearrange"
+ },
+ {
+  "word": "reopen",
+  "meaning": "다시 열다, 재개하다",
+  "norm": "reopen"
+ },
+ {
+  "word": "soap",
+  "meaning": "비누",
+  "norm": "soap"
+ },
+ {
+  "word": "spokesperson",
+  "meaning": "대변인",
+  "norm": "spokesperson"
+ },
+ {
+  "word": "superior",
+  "meaning": "상관, 상사, 우수한",
+  "norm": "superior"
+ },
+ {
+  "word": "airfare",
+  "meaning": "항공 요금, 항공료",
+  "norm": "airfare"
+ },
+ {
+  "word": "bake",
+  "meaning": "굽다",
+  "norm": "bake"
+ },
+ {
+  "word": "businessperson",
+  "meaning": "사업가, 기업인",
+  "norm": "businessperson"
+ },
+ {
+  "word": "considerably",
+  "meaning": "상당히, 많이",
+  "norm": "considerably"
+ },
+ {
+  "word": "faulty",
+  "meaning": "결함 있는, 불완전한",
+  "norm": "faulty"
+ },
+ {
+  "word": "hobby",
+  "meaning": "취미",
+  "norm": "hobby"
+ },
+ {
+  "word": "informal",
+  "meaning": "격식 없는, 비공식적인",
+  "norm": "informal"
+ },
+ {
+  "word": "kilometer",
+  "meaning": "킬로미터",
+  "norm": "kilometer"
+ },
+ {
+  "word": "lawn",
+  "meaning": "잔디밭",
+  "norm": "lawn"
+ },
+ {
+  "word": "microscope",
+  "meaning": "현미경",
+  "norm": "microscope"
+ },
+ {
+  "word": "mislead",
+  "meaning": "오해하게 하다, 잘못 이끌다, 속이다",
+  "norm": "mislead"
+ },
+ {
+  "word": "misplace",
+  "meaning": "잘못 두다, 둔 곳을 잊다",
+  "norm": "misplace"
+ },
+ {
+  "word": "newsstand",
+  "meaning": "신문 가판대",
+  "norm": "newsstand"
+ },
+ {
+  "word": "overhead",
+  "meaning": "간접비, 고정비, 머리 위의",
+  "norm": "overhead"
+ },
+ {
+  "word": "portfolio",
+  "meaning": "포트폴리오, 투자 자산",
+  "norm": "portfolio"
+ },
+ {
+  "word": "rack",
+  "meaning": "선반, 걸이, 거치대",
+  "norm": "rack"
+ },
+ {
+  "word": "remodel",
+  "meaning": "개조하다, 리모델링하다",
+  "norm": "remodel"
+ },
+ {
+  "word": "statistics",
+  "meaning": "통계, 통계학",
+  "norm": "statistics"
+ },
+ {
+  "word": "tunnel",
+  "meaning": "터널",
+  "norm": "tunnel"
+ },
+ {
+  "word": "unlimited",
+  "meaning": "무제한의, 무한한",
+  "norm": "unlimited"
+ },
+ {
+  "word": "vitamin",
+  "meaning": "비타민",
+  "norm": "vitamin"
+ },
+ {
+  "word": "zoo",
+  "meaning": "동물원",
+  "norm": "zoo"
+ },
+ {
+  "word": "alert",
+  "meaning": "깨어 있는, 경계하는, 기민한",
+  "norm": "alert"
+ },
+ {
+  "word": "auditorium",
+  "meaning": "객석, 강당",
+  "norm": "auditorium"
+ },
+ {
+  "word": "celebrity",
+  "meaning": "유명인, 연예인",
+  "norm": "celebrity"
+ },
+ {
+  "word": "deduct",
+  "meaning": "공제하다, 빼다",
+  "norm": "deduct"
+ },
+ {
+  "word": "disruption",
+  "meaning": "중단, 혼란, 방해",
+  "norm": "disruption"
+ },
+ {
+  "word": "electrician",
+  "meaning": "전기 기사, 전기공",
+  "norm": "electrician"
+ },
+ {
+  "word": "enthusiastic",
+  "meaning": "열정적인, 열렬한",
+  "norm": "enthusiastic"
+ },
+ {
+  "word": "graduation",
+  "meaning": "졸업식, 졸업",
+  "norm": "graduation"
+ },
+ {
+  "word": "icy",
+  "meaning": "얼음으로 덮인, 얼음같이 찬",
+  "norm": "icy"
+ },
+ {
+  "word": "irregular",
+  "meaning": "불규칙한, 비정기적인",
+  "norm": "irregular"
+ },
+ {
+  "word": "login",
+  "meaning": "로그인하다, 로그인",
+  "norm": "login"
+ },
+ {
+  "word": "managerial",
+  "meaning": "관리의, 경영의",
+  "norm": "managerial"
+ },
+ {
+  "word": "mineral",
+  "meaning": "광물, 미네랄",
+  "norm": "mineral"
+ },
+ {
+  "word": "motorcycle",
+  "meaning": "오토바이",
+  "norm": "motorcycle"
+ },
+ {
+  "word": "necessity",
+  "meaning": "필수품, 필요성",
+  "norm": "necessity"
+ },
+ {
+  "word": "planner",
+  "meaning": "계획자, 기획자, 플래너",
+  "norm": "planner"
+ },
+ {
+  "word": "programmer",
+  "meaning": "프로그래머",
+  "norm": "programmer"
+ },
+ {
+  "word": "proofread",
+  "meaning": "교정하다, 교정을 보다",
+  "norm": "proofread"
+ },
+ {
+  "word": "recruiter",
+  "meaning": "채용 담당자",
+  "norm": "recruiter"
+ },
+ {
+  "word": "remainder",
+  "meaning": "나머지, 잔여",
+  "norm": "remainder"
+ },
+ {
+  "word": "statue",
+  "meaning": "조각상, 동상",
+  "norm": "statue"
+ },
+ {
+  "word": "steadily",
+  "meaning": "꾸준히, 착실히",
+  "norm": "steadily"
+ },
+ {
+  "word": "stockholder",
+  "meaning": "주주",
+  "norm": "stockholder"
+ },
+ {
+  "word": "vacant",
+  "meaning": "비어 있는, 공석인",
+  "norm": "vacant"
+ },
+ {
+  "word": "accessory",
+  "meaning": "부속품, 액세서리, 공범",
+  "norm": "accessory"
+ },
+ {
+  "word": "assembly",
+  "meaning": "집회, 모임, 조립",
+  "norm": "assembly"
+ },
+ {
+  "word": "basket",
+  "meaning": "바구니",
+  "norm": "basket"
+ },
+ {
+  "word": "certification",
+  "meaning": "증명서, 인증, 자격증",
+  "norm": "certification"
+ },
+ {
+  "word": "closure",
+  "meaning": "폐쇄, 폐업",
+  "norm": "closure"
+ },
+ {
+  "word": "dislike",
+  "meaning": "싫어하다",
+  "norm": "dislike"
+ },
+ {
+  "word": "downstairs",
+  "meaning": "아래층에, 아래층으로",
+  "norm": "downstairs"
+ },
+ {
+  "word": "expiration",
+  "meaning": "만료, 만기",
+  "norm": "expiration"
+ },
+ {
+  "word": "headache",
+  "meaning": "두통, 골칫거리",
+  "norm": "headache"
+ },
+ {
+  "word": "jam",
+  "meaning": "밀어 넣다, 쑤셔 넣다, 막히다",
+  "norm": "jam"
+ },
+ {
+  "word": "nail",
+  "meaning": "못",
+  "norm": "nail"
+ },
+ {
+  "word": "pedestrian",
+  "meaning": "보행자",
+  "norm": "pedestrian"
+ },
+ {
+  "word": "projection",
+  "meaning": "예측, 추정, 투사",
+  "norm": "projection"
+ },
+ {
+  "word": "sleeve",
+  "meaning": "소매",
+  "norm": "sleeve"
+ },
+ {
+  "word": "takeover",
+  "meaning": "인수, 경영권 인수",
+  "norm": "takeover"
+ },
+ {
+  "word": "unsure",
+  "meaning": "확신이 없는, 불확실한",
+  "norm": "unsure"
+ },
+ {
+  "word": "upstairs",
+  "meaning": "위층에, 위층으로",
+  "norm": "upstairs"
+ },
+ {
+  "word": "verbal",
+  "meaning": "구두의, 말의, 언어의",
+  "norm": "verbal"
+ },
+ {
+  "word": "visa",
+  "meaning": "비자, 사증",
+  "norm": "visa"
+ },
+ {
+  "word": "wildlife",
+  "meaning": "야생 생물, 야생 동물",
+  "norm": "wildlife"
+ },
+ {
+  "word": "workforce",
+  "meaning": "전 직원, 노동력, 인력",
+  "norm": "workforce"
+ },
+ {
+  "word": "absent",
+  "meaning": "결석한, 부재의, 없는",
+  "norm": "absent"
+ },
+ {
+  "word": "accumulate",
+  "meaning": "축적하다, 모으다, 쌓다",
+  "norm": "accumulate"
+ },
+ {
+  "word": "appraisal",
+  "meaning": "평가, 감정",
+  "norm": "appraisal"
+ },
+ {
+  "word": "apprentice",
+  "meaning": "견습생, 수습생",
+  "norm": "apprentice"
+ },
+ {
+  "word": "businessman",
+  "meaning": "사업가, 실업가",
+  "norm": "businessman"
+ },
+ {
+  "word": "ceiling",
+  "meaning": "천장, 상한",
+  "norm": "ceiling"
+ },
+ {
+  "word": "colorful",
+  "meaning": "다채로운, 화려한",
+  "norm": "colorful"
+ },
+ {
+  "word": "compensate",
+  "meaning": "보상하다, 보수를 주다",
+  "norm": "compensate"
+ },
+ {
+  "word": "costume",
+  "meaning": "의상, 분장, 복장",
+  "norm": "costume"
+ },
+ {
+  "word": "editorial",
+  "meaning": "사설",
+  "norm": "editorial"
+ },
+ {
+  "word": "effectiveness",
+  "meaning": "효과, 유효성, 효율성",
+  "norm": "effectiveness"
+ },
+ {
+  "word": "facilitate",
+  "meaning": "용이하게 하다, 촉진하다",
+  "norm": "facilitate"
+ },
+ {
+  "word": "firefighter",
+  "meaning": "소방관",
+  "norm": "firefighter"
+ },
+ {
+  "word": "gasoline",
+  "meaning": "휘발유, 가솔린",
+  "norm": "gasoline"
+ },
+ {
+  "word": "inappropriate",
+  "meaning": "부적절한",
+  "norm": "inappropriate"
+ },
+ {
+  "word": "internet",
+  "meaning": "인터넷",
+  "norm": "internet"
+ },
+ {
+  "word": "landlord",
+  "meaning": "집주인, 임대인",
+  "norm": "landlord"
+ },
+ {
+  "word": "layout",
+  "meaning": "배치, 구획, 레이아웃",
+  "norm": "layout"
+ },
+ {
+  "word": "lunchtime",
+  "meaning": "점심시간",
+  "norm": "lunchtime"
+ },
+ {
+  "word": "payroll",
+  "meaning": "급여 총액, 급여 대장, 직원 명단",
+  "norm": "payroll"
+ },
+ {
+  "word": "pharmaceutical",
+  "meaning": "제약의, 약학의",
+  "norm": "pharmaceutical"
+ },
+ {
+  "word": "premium",
+  "meaning": "할증금, 보험료, 프리미엄",
+  "norm": "premium"
+ },
+ {
+  "word": "safely",
+  "meaning": "안전하게",
+  "norm": "safely"
+ },
+ {
+  "word": "simplify",
+  "meaning": "단순화하다, 간소화하다",
+  "norm": "simplify"
+ },
+ {
+  "word": "specialty",
+  "meaning": "전문, 장기, 특산품",
+  "norm": "specialty"
+ },
+ {
+  "word": "tech",
+  "meaning": "기술, 테크",
+  "norm": "tech"
+ },
+ {
+  "word": "unexpected",
+  "meaning": "예상치 못한, 뜻밖의",
+  "norm": "unexpected"
+ },
+ {
+  "word": "unspecified",
+  "meaning": "명시되지 않은, 불특정한",
+  "norm": "unspecified"
+ },
+ {
+  "word": "adhere",
+  "meaning": "준수하다, 고수하다, 들러붙다",
+  "norm": "adhere"
+ },
+ {
+  "word": "bankrupt",
+  "meaning": "파산한",
+  "norm": "bankrupt"
+ },
+ {
+  "word": "caution",
+  "meaning": "주의, 경고, 조심",
+  "norm": "caution"
+ },
+ {
+  "word": "clip",
+  "meaning": "자르다, 깎다, 오려 내다",
+  "norm": "clip"
+ },
+ {
+  "word": "comply",
+  "meaning": "준수하다, 따르다",
+  "norm": "comply"
+ },
+ {
+  "word": "diner",
+  "meaning": "작은 식당, 식사하는 사람",
+  "norm": "diner"
+ },
+ {
+  "word": "duplicate",
+  "meaning": "복사하다, 복제하다",
+  "norm": "duplicate"
+ },
+ {
+  "word": "eager",
+  "meaning": "열망하는, 열성적인, 간절히 바라는",
+  "norm": "eager"
+ },
+ {
+  "word": "economist",
+  "meaning": "경제학자",
+  "norm": "economist"
+ },
+ {
+  "word": "embassy",
+  "meaning": "대사관",
+  "norm": "embassy"
+ },
+ {
+  "word": "fasten",
+  "meaning": "매다, 고정하다, 잠그다",
+  "norm": "fasten"
+ },
+ {
+  "word": "harmful",
+  "meaning": "해로운, 유해한",
+  "norm": "harmful"
+ },
+ {
+  "word": "informative",
+  "meaning": "유익한, 정보가 많은",
+  "norm": "informative"
+ },
+ {
+  "word": "institute",
+  "meaning": "교육 기관, 연구소, 협회",
+  "norm": "institute"
+ },
+ {
+  "word": "kit",
+  "meaning": "도구 세트, 키트",
+  "norm": "kit"
+ },
+ {
+  "word": "locally",
+  "meaning": "지역적으로, 현지에서, 근처에",
+  "norm": "locally"
+ },
+ {
+  "word": "mentor",
+  "meaning": "멘토, 조언자, 스승",
+  "norm": "mentor"
+ },
+ {
+  "word": "nominate",
+  "meaning": "지명하다, 추천하다, 임명하다",
+  "norm": "nominate"
+ },
+ {
+  "word": "opt",
+  "meaning": "선택하다, 고르다",
+  "norm": "opt"
+ },
+ {
+  "word": "parade",
+  "meaning": "행진하다, 행진",
+  "norm": "parade"
+ },
+ {
+  "word": "physician",
+  "meaning": "의사, 내과 의사",
+  "norm": "physician"
+ },
+ {
+  "word": "polish",
+  "meaning": "닦다, 광내다, 다듬다",
+  "norm": "polish"
+ },
+ {
+  "word": "postage",
+  "meaning": "우편 요금, 우송료",
+  "norm": "postage"
+ },
+ {
+  "word": "recreational",
+  "meaning": "여가의, 오락의, 레크리에이션의",
+  "norm": "recreational"
+ },
+ {
+  "word": "rehearse",
+  "meaning": "연습하다, 리허설하다",
+  "norm": "rehearse"
+ },
+ {
+  "word": "removal",
+  "meaning": "제거, 이전, 철거",
+  "norm": "removal"
+ },
+ {
+  "word": "satisfactory",
+  "meaning": "만족스러운, 충분한",
+  "norm": "satisfactory"
+ },
+ {
+  "word": "seasonal",
+  "meaning": "계절적인, 계절의, 철 따른",
+  "norm": "seasonal"
+ },
+ {
+  "word": "separately",
+  "meaning": "따로, 별도로, 개별적으로",
+  "norm": "separately"
+ },
+ {
+  "word": "turnover",
+  "meaning": "매출액, 거래액, 이직률",
+  "norm": "turnover"
+ },
+ {
+  "word": "unnecessary",
+  "meaning": "불필요한",
+  "norm": "unnecessary"
+ },
+ {
+  "word": "accordingly",
+  "meaning": "그에 따라, 따라서",
+  "norm": "accordingly"
+ },
+ {
+  "word": "apple",
+  "meaning": "사과",
+  "norm": "apple"
+ },
+ {
+  "word": "applicable",
+  "meaning": "해당되는, 적용 가능한",
+  "norm": "applicable"
+ },
+ {
+  "word": "auction",
+  "meaning": "경매",
+  "norm": "auction"
+ },
+ {
+  "word": "balcony",
+  "meaning": "발코니",
+  "norm": "balcony"
+ },
+ {
+  "word": "basement",
+  "meaning": "지하실, 지하층",
+  "norm": "basement"
+ },
+ {
+  "word": "beforehand",
+  "meaning": "미리, 사전에",
+  "norm": "beforehand"
+ },
+ {
+  "word": "culinary",
+  "meaning": "요리의, 요리용의",
+  "norm": "culinary"
+ },
+ {
+  "word": "documentary",
+  "meaning": "다큐멘터리, 기록물",
+  "norm": "documentary"
+ },
+ {
+  "word": "downturn",
+  "meaning": "침체, 하락, 경기 침체",
+  "norm": "downturn"
+ },
+ {
+  "word": "earthquake",
+  "meaning": "지진",
+  "norm": "earthquake"
+ },
+ {
+  "word": "elegant",
+  "meaning": "우아한, 품위 있는",
+  "norm": "elegant"
+ },
+ {
+  "word": "excessive",
+  "meaning": "과도한, 지나친",
+  "norm": "excessive"
+ },
+ {
+  "word": "generic",
+  "meaning": "일반적인, 포괄적인, 상표 없는",
+  "norm": "generic"
+ },
+ {
+  "word": "jazz",
+  "meaning": "재즈",
+  "norm": "jazz"
+ },
+ {
+  "word": "lifetime",
+  "meaning": "평생, 일생",
+  "norm": "lifetime"
+ },
+ {
+  "word": "massage",
+  "meaning": "마사지하다, 마사지",
+  "norm": "massage"
+ },
+ {
+  "word": "maximize",
+  "meaning": "극대화하다, 최대화하다",
+  "norm": "maximize"
+ },
+ {
+  "word": "mild",
+  "meaning": "순한, 온화한, 가벼운",
+  "norm": "mild"
+ },
+ {
+  "word": "ongoing",
+  "meaning": "진행 중인, 계속되는",
+  "norm": "ongoing"
+ },
+ {
+  "word": "periodically",
+  "meaning": "주기적으로, 정기적으로",
+  "norm": "periodically"
+ },
+ {
+  "word": "pie",
+  "meaning": "파이",
+  "norm": "pie"
+ },
+ {
+  "word": "plug",
+  "meaning": "막다, 플러그, 마개",
+  "norm": "plug"
+ },
+ {
+  "word": "recruitment",
+  "meaning": "채용, 모집",
+  "norm": "recruitment"
+ },
+ {
+  "word": "referee",
+  "meaning": "심판, 추천인",
+  "norm": "referee"
+ },
+ {
+  "word": "referral",
+  "meaning": "추천, 소개, 위탁",
+  "norm": "referral"
+ },
+ {
+  "word": "renown",
+  "meaning": "명성",
+  "norm": "renown"
+ },
+ {
+  "word": "runner",
+  "meaning": "달리는 사람, 주자",
+  "norm": "runner"
+ },
+ {
+  "word": "sock",
+  "meaning": "양말",
+  "norm": "sock"
+ },
+ {
+  "word": "spam",
+  "meaning": "스팸, 스팸 메일",
+  "norm": "spam"
+ },
+ {
+  "word": "surf",
+  "meaning": "웹서핑하다, 서핑하다",
+  "norm": "surf"
+ },
+ {
+  "word": "timetable",
+  "meaning": "시간표, 일정표",
+  "norm": "timetable"
+ },
+ {
+  "word": "vase",
+  "meaning": "꽃병",
+  "norm": "vase"
+ },
+ {
+  "word": "aboard",
+  "meaning": "탑승하여, 승선하여",
+  "norm": "aboard"
+ },
+ {
+  "word": "advancement",
+  "meaning": "발전, 승진, 진보",
+  "norm": "advancement"
+ },
+ {
+  "word": "advertiser",
+  "meaning": "광고주",
+  "norm": "advertiser"
+ },
+ {
+  "word": "alternatively",
+  "meaning": "그 대신에, 또는",
+  "norm": "alternatively"
+ },
+ {
+  "word": "amuse",
+  "meaning": "즐겁게 하다, 재미있게 하다",
+  "norm": "amuse"
+ },
+ {
+  "word": "attorney",
+  "meaning": "변호사",
+  "norm": "attorney"
+ },
+ {
+  "word": "authorization",
+  "meaning": "허가, 승인",
+  "norm": "authorization"
+ },
+ {
+  "word": "campus",
+  "meaning": "캠퍼스, 교정",
+  "norm": "campus"
+ },
+ {
+  "word": "candy",
+  "meaning": "사탕",
+  "norm": "candy"
+ },
+ {
+  "word": "certify",
+  "meaning": "증명하다, 인증하다",
+  "norm": "certify"
+ },
+ {
+  "word": "checkout",
+  "meaning": "체크아웃, 퇴실, 계산대",
+  "norm": "checkout"
+ },
+ {
+  "word": "chemistry",
+  "meaning": "화학",
+  "norm": "chemistry"
+ },
+ {
+  "word": "circulation",
+  "meaning": "발행 부수, 유통, 순환",
+  "norm": "circulation"
+ },
+ {
+  "word": "concierge",
+  "meaning": "안내원, 컨시어지",
+  "norm": "concierge"
+ },
+ {
+  "word": "consent",
+  "meaning": "동의하다, 동의, 승낙",
+  "norm": "consent"
+ },
+ {
+  "word": "consistently",
+  "meaning": "일관되게, 꾸준히",
+  "norm": "consistently"
+ },
+ {
+  "word": "cookie",
+  "meaning": "쿠키",
+  "norm": "cookie"
+ },
+ {
+  "word": "deck",
+  "meaning": "데크, 갑판",
+  "norm": "deck"
+ },
+ {
+  "word": "descriptive",
+  "meaning": "묘사적인, 서술적인",
+  "norm": "descriptive"
+ },
+ {
+  "word": "detach",
+  "meaning": "떼다, 분리하다",
+  "norm": "detach"
+ },
+ {
+  "word": "documentation",
+  "meaning": "문서화, 증빙 서류, 기록",
+  "norm": "documentation"
+ },
+ {
+  "word": "entrepreneur",
+  "meaning": "기업가, 사업가",
+  "norm": "entrepreneur"
+ },
+ {
+  "word": "exceptional",
+  "meaning": "뛰어난, 특출한, 예외적인",
+  "norm": "exceptional"
+ },
+ {
+  "word": "familiarize",
+  "meaning": "익숙하게 하다, 숙지시키다",
+  "norm": "familiarize"
+ },
+ {
+  "word": "hotline",
+  "meaning": "직통 전화, 상담 전화",
+  "norm": "hotline"
+ },
+ {
+  "word": "intonation",
+  "meaning": "억양",
+  "norm": "intonation"
+ },
+ {
+  "word": "invention",
+  "meaning": "발명, 발명품",
+  "norm": "invention"
+ },
+ {
+  "word": "irritate",
+  "meaning": "짜증 나게 하다, 자극하다",
+  "norm": "irritate"
+ },
+ {
+  "word": "locker",
+  "meaning": "사물함",
+  "norm": "locker"
+ },
+ {
+  "word": "overlook",
+  "meaning": "간과하다, 내려다보다",
+  "norm": "overlook"
+ },
+ {
+  "word": "patent",
+  "meaning": "특허, 특허권",
+  "norm": "patent"
+ },
+ {
+  "word": "payable",
+  "meaning": "지불해야 할, 미지급의",
+  "norm": "payable"
+ },
+ {
+  "word": "preliminary",
+  "meaning": "예비의, 사전의, 예선",
+  "norm": "preliminary"
+ },
+ {
+  "word": "salesman",
+  "meaning": "남자 판매원, 세일즈맨",
+  "norm": "salesman"
+ },
+ {
+  "word": "sauna",
+  "meaning": "사우나",
+  "norm": "sauna"
+ },
+ {
+  "word": "smoothly",
+  "meaning": "순조롭게, 원활하게",
+  "norm": "smoothly"
+ },
+ {
+  "word": "sunshine",
+  "meaning": "햇빛, 햇살",
+  "norm": "sunshine"
+ },
+ {
+  "word": "tow",
+  "meaning": "견인하다, 끌다",
+  "norm": "tow"
+ },
+ {
+  "word": "translator",
+  "meaning": "번역가, 통역사",
+  "norm": "translator"
+ },
+ {
+  "word": "tuition",
+  "meaning": "수업료, 등록금",
+  "norm": "tuition"
+ },
+ {
+  "word": "unavailable",
+  "meaning": "이용할 수 없는, 부재중인",
+  "norm": "unavailable"
+ },
+ {
+  "word": "violation",
+  "meaning": "위반",
+  "norm": "violation"
+ },
+ {
+  "word": "webpage",
+  "meaning": "웹페이지",
+  "norm": "webpage"
+ },
+ {
+  "word": "acceptance",
+  "meaning": "수용, 수락, 받아들임",
+  "norm": "acceptance"
+ },
+ {
+  "word": "allocate",
+  "meaning": "할당하다, 배분하다",
+  "norm": "allocate"
+ },
+ {
+  "word": "ambitious",
+  "meaning": "야심 찬, 의욕적인",
+  "norm": "ambitious"
+ },
+ {
+  "word": "appendix",
+  "meaning": "부록",
+  "norm": "appendix"
+ },
+ {
+  "word": "booth",
+  "meaning": "부스, 칸막이 공간",
+  "norm": "booth"
+ },
+ {
+  "word": "clarify",
+  "meaning": "명확히 하다, 해명하다",
+  "norm": "clarify"
+ },
+ {
+  "word": "classmate",
+  "meaning": "반 친구, 급우",
+  "norm": "classmate"
+ },
+ {
+  "word": "compile",
+  "meaning": "취합하다, 편찬하다",
+  "norm": "compile"
+ },
+ {
+  "word": "correction",
+  "meaning": "수정, 정정",
+  "norm": "correction"
+ },
+ {
+  "word": "customize",
+  "meaning": "맞춤 제작하다, 주문 제작하다",
+  "norm": "customize"
+ },
+ {
+  "word": "dedication",
+  "meaning": "헌신, 전념",
+  "norm": "dedication"
+ },
+ {
+  "word": "diagnose",
+  "meaning": "진단하다",
+  "norm": "diagnose"
+ },
+ {
+  "word": "discontinue",
+  "meaning": "중단하다, 단종하다",
+  "norm": "discontinue"
+ },
+ {
+  "word": "dishwasher",
+  "meaning": "식기세척기",
+  "norm": "dishwasher"
+ },
+ {
+  "word": "drought",
+  "meaning": "가뭄",
+  "norm": "drought"
+ },
+ {
+  "word": "economize",
+  "meaning": "절약하다",
+  "norm": "economize"
+ },
+ {
+  "word": "entree",
+  "meaning": "주요리, 앙트레",
+  "norm": "entree"
+ },
+ {
+  "word": "firework",
+  "meaning": "불꽃놀이, 폭죽",
+  "norm": "firework"
+ },
+ {
+  "word": "freight",
+  "meaning": "화물, 운송",
+  "norm": "freight"
+ },
+ {
+  "word": "fry",
+  "meaning": "튀기다, 볶다",
+  "norm": "fry"
+ },
+ {
+  "word": "gallon",
+  "meaning": "갤런",
+  "norm": "gallon"
+ },
+ {
+  "word": "gardener",
+  "meaning": "정원사",
+  "norm": "gardener"
+ },
+ {
+  "word": "ideally",
+  "meaning": "이상적으로",
+  "norm": "ideally"
+ },
+ {
+  "word": "inclusive",
+  "meaning": "포함된, 포괄적인",
+  "norm": "inclusive"
+ },
+ {
+  "word": "insufficient",
+  "meaning": "불충분한, 부족한",
+  "norm": "insufficient"
+ },
+ {
+  "word": "introductory",
+  "meaning": "소개의, 입문의, 서두의",
+  "norm": "introductory"
+ },
+ {
+  "word": "junk",
+  "meaning": "잡동사니, 쓰레기",
+  "norm": "junk"
+ },
+ {
+  "word": "ma'am",
+  "meaning": "부인, 사모님",
+  "norm": "ma'am"
+ },
+ {
+  "word": "mileage",
+  "meaning": "주행 거리, 마일리지",
+  "norm": "mileage"
+ },
+ {
+  "word": "noisy",
+  "meaning": "시끄러운",
+  "norm": "noisy"
+ },
+ {
+  "word": "pan",
+  "meaning": "프라이팬, 냄비",
+  "norm": "pan"
+ },
+ {
+  "word": "parcel",
+  "meaning": "소포, 꾸러미",
+  "norm": "parcel"
+ },
+ {
+  "word": "pasta",
+  "meaning": "파스타",
+  "norm": "pasta"
+ },
+ {
+  "word": "periodical",
+  "meaning": "정기 간행물, 잡지",
+  "norm": "periodical"
+ },
+ {
+  "word": "pill",
+  "meaning": "알약",
+  "norm": "pill"
+ },
+ {
+  "word": "portable",
+  "meaning": "휴대용의, 휴대 가능한",
+  "norm": "portable"
+ },
+ {
+  "word": "punctual",
+  "meaning": "시간을 엄수하는, 시간을 지키는",
+  "norm": "punctual"
+ },
+ {
+  "word": "recreation",
+  "meaning": "여가 활동, 레크리에이션",
+  "norm": "recreation"
+ },
+ {
+  "word": "relieve",
+  "meaning": "덜어 주다, 완화하다, 교대하다",
+  "norm": "relieve"
+ },
+ {
+  "word": "reminder",
+  "meaning": "알림, 상기시키는 것",
+  "norm": "reminder"
+ },
+ {
+  "word": "scarf",
+  "meaning": "스카프, 목도리",
+  "norm": "scarf"
+ },
+ {
+  "word": "seaside",
+  "meaning": "해변, 바닷가",
+  "norm": "seaside"
+ },
+ {
+  "word": "shorten",
+  "meaning": "줄이다, 단축하다",
+  "norm": "shorten"
+ },
+ {
+  "word": "specially",
+  "meaning": "특별히",
+  "norm": "specially"
+ },
+ {
+  "word": "spill",
+  "meaning": "쏟다, 엎지르다",
+  "norm": "spill"
+ },
+ {
+  "word": "spouse",
+  "meaning": "배우자",
+  "norm": "spouse"
+ },
+ {
+  "word": "subtract",
+  "meaning": "빼다, 공제하다",
+  "norm": "subtract"
+ },
+ {
+  "word": "tablet",
+  "meaning": "알약, 정제, 태블릿",
+  "norm": "tablet"
+ },
+ {
+  "word": "ton",
+  "meaning": "톤",
+  "norm": "ton"
+ },
+ {
+  "word": "vend",
+  "meaning": "팔다, 판매하다",
+  "norm": "vend"
+ },
+ {
+  "word": "yoga",
+  "meaning": "요가",
+  "norm": "yoga"
+ },
+ {
+  "word": "accent",
+  "meaning": "억양, 말투, 강조",
+  "norm": "accent"
+ },
+ {
+  "word": "advisory",
+  "meaning": "자문의, 권고의",
+  "norm": "advisory"
+ },
+ {
+  "word": "asleep",
+  "meaning": "잠든, 자고 있는",
+  "norm": "asleep"
+ },
+ {
+  "word": "authentic",
+  "meaning": "진짜의, 진품의, 정통의",
+  "norm": "authentic"
+ },
+ {
+  "word": "bakery",
+  "meaning": "빵집, 제과점",
+  "norm": "bakery"
+ },
+ {
+  "word": "carton",
+  "meaning": "곽, 상자",
+  "norm": "carton"
+ },
+ {
+  "word": "compartment",
+  "meaning": "칸, 구획, 객실",
+  "norm": "compartment"
+ },
+ {
+  "word": "compatible",
+  "meaning": "호환되는, 잘 맞는",
+  "norm": "compatible"
+ },
+ {
+  "word": "consumption",
+  "meaning": "섭취, 소비",
+  "norm": "consumption"
+ },
+ {
+  "word": "conveniently",
+  "meaning": "편리하게",
+  "norm": "conveniently"
+ },
+ {
+  "word": "cosmetic",
+  "meaning": "미용의, 겉치레의",
+  "norm": "cosmetic"
+ },
+ {
+  "word": "courtesy",
+  "meaning": "예의, 호의",
+  "norm": "courtesy"
+ },
+ {
+  "word": "creativity",
+  "meaning": "창의성, 창의력",
+  "norm": "creativity"
+ },
+ {
+  "word": "disagreement",
+  "meaning": "의견 차이, 불일치",
+  "norm": "disagreement"
+ },
+ {
+  "word": "disappointment",
+  "meaning": "실망",
+  "norm": "disappointment"
+ },
+ {
+  "word": "dissatisfy",
+  "meaning": "불만을 갖게 하다",
+  "norm": "dissatisfy"
+ },
+ {
+  "word": "enjoyable",
+  "meaning": "즐거운, 재미있는",
+  "norm": "enjoyable"
+ },
+ {
+  "word": "faculty",
+  "meaning": "교수진, 교직원, 능력",
+  "norm": "faculty"
+ },
+ {
+  "word": "favorable",
+  "meaning": "호의적인, 유리한",
+  "norm": "favorable"
+ },
+ {
+  "word": "foreman",
+  "meaning": "현장 감독, 반장",
+  "norm": "foreman"
+ },
+ {
+  "word": "forum",
+  "meaning": "토론회, 포럼",
+  "norm": "forum"
+ },
+ {
+  "word": "founder",
+  "meaning": "창립자, 설립자",
+  "norm": "founder"
+ },
+ {
+  "word": "fundraise",
+  "meaning": "모금하다, 기금을 모으다",
+  "norm": "fundraise"
+ },
+ {
+  "word": "graphics",
+  "meaning": "그래픽, 그림",
+  "norm": "graphics"
+ },
+ {
+  "word": "handy",
+  "meaning": "편리한, 유용한, 손재주 있는",
+  "norm": "handy"
+ },
+ {
+  "word": "hazardous",
+  "meaning": "위험한, 유해한",
+  "norm": "hazardous"
+ },
+ {
+  "word": "healthcare",
+  "meaning": "의료, 보건",
+  "norm": "healthcare"
+ },
+ {
+  "word": "humidity",
+  "meaning": "습도",
+  "norm": "humidity"
+ },
+ {
+  "word": "influential",
+  "meaning": "영향력 있는",
+  "norm": "influential"
+ },
+ {
+  "word": "nationwide",
+  "meaning": "전국적인, 전국적으로",
+  "norm": "nationwide"
+ },
+ {
+  "word": "pad",
+  "meaning": "메모장, 패드",
+  "norm": "pad"
+ },
+ {
+  "word": "paraphrase",
+  "meaning": "바꾸어 말하다, 의역하다",
+  "norm": "paraphrase"
+ },
+ {
+  "word": "placement",
+  "meaning": "배치, 취업 알선",
+  "norm": "placement"
+ },
+ {
+  "word": "postal",
+  "meaning": "우편의",
+  "norm": "postal"
+ },
+ {
+  "word": "publicity",
+  "meaning": "홍보, 광고, 언론의 관심",
+  "norm": "publicity"
+ },
+ {
+  "word": "renter",
+  "meaning": "임차인, 세입자",
+  "norm": "renter"
+ },
+ {
+  "word": "repairperson",
+  "meaning": "수리공, 수리 기사",
+  "norm": "repairperson"
+ },
+ {
+  "word": "repeatedly",
+  "meaning": "반복적으로, 되풀이하여",
+  "norm": "repeatedly"
+ },
+ {
+  "word": "restroom",
+  "meaning": "화장실",
+  "norm": "restroom"
+ },
+ {
+  "word": "silently",
+  "meaning": "조용히, 말없이",
+  "norm": "silently"
+ },
+ {
+  "word": "spa",
+  "meaning": "스파, 온천",
+  "norm": "spa"
+ },
+ {
+  "word": "spreadsheet",
+  "meaning": "스프레드시트",
+  "norm": "spreadsheet"
+ },
+ {
+  "word": "stapler",
+  "meaning": "스테이플러, 호치키스",
+  "norm": "stapler"
+ },
+ {
+  "word": "streamline",
+  "meaning": "간소화하다, 능률화하다",
+  "norm": "streamline"
+ },
+ {
+  "word": "substantially",
+  "meaning": "상당히, 크게",
+  "norm": "substantially"
+ },
+ {
+  "word": "teller",
+  "meaning": "은행 창구 직원, 출납원",
+  "norm": "teller"
+ },
+ {
+  "word": "tidy",
+  "meaning": "정돈하다, 깔끔한",
+  "norm": "tidy"
+ },
+ {
+  "word": "toll",
+  "meaning": "통행료, 사용료",
+  "norm": "toll"
+ },
+ {
+  "word": "toner",
+  "meaning": "토너",
+  "norm": "toner"
+ },
+ {
+  "word": "urgently",
+  "meaning": "급히, 긴급하게",
+  "norm": "urgently"
+ },
+ {
+  "word": "walkway",
+  "meaning": "보도, 통로",
+  "norm": "walkway"
+ },
+ {
+  "word": "absorb",
+  "meaning": "흡수하다, 받아들이다",
+  "norm": "absorb"
+ },
+ {
+  "word": "administer",
+  "meaning": "관리하다, 집행하다, 투여하다",
+  "norm": "administer"
+ },
+ {
+  "word": "ample",
+  "meaning": "풍부한, 널찍한",
+  "norm": "ample"
+ },
+ {
+  "word": "antique",
+  "meaning": "골동품, 고풍스러운",
+  "norm": "antique"
+ },
+ {
+  "word": "bean",
+  "meaning": "콩",
+  "norm": "bean"
+ },
+ {
+  "word": "browse",
+  "meaning": "둘러보다, 훑어보다",
+  "norm": "browse"
+ },
+ {
+  "word": "bye",
+  "meaning": "안녕, 잘 가",
+  "norm": "bye"
+ },
+ {
+  "word": "careless",
+  "meaning": "부주의한, 경솔한",
+  "norm": "careless"
+ },
+ {
+  "word": "collector",
+  "meaning": "수집가, 징수원",
+  "norm": "collector"
+ },
+ {
+  "word": "conform",
+  "meaning": "따르다, 순응하다, 부합하다",
+  "norm": "conform"
+ },
+ {
+  "word": "congestion",
+  "meaning": "혼잡, 정체, 막힘",
+  "norm": "congestion"
+ },
+ {
+  "word": "contradiction",
+  "meaning": "모순, 반박",
+  "norm": "contradiction"
+ },
+ {
+  "word": "contrary",
+  "meaning": "반대의, 상반된",
+  "norm": "contrary"
+ },
+ {
+  "word": "diploma",
+  "meaning": "졸업장, 수료증",
+  "norm": "diploma"
+ },
+ {
+  "word": "distributor",
+  "meaning": "유통업자, 배급사",
+  "norm": "distributor"
+ },
+ {
+  "word": "dive",
+  "meaning": "다이빙하다, 잠수하다",
+  "norm": "dive"
+ },
+ {
+  "word": "energetic",
+  "meaning": "활기찬, 정력적인",
+  "norm": "energetic"
+ },
+ {
+  "word": "environmentally",
+  "meaning": "환경적으로",
+  "norm": "environmentally"
+ },
+ {
+  "word": "escalator",
+  "meaning": "에스컬레이터",
+  "norm": "escalator"
+ },
+ {
+  "word": "exotic",
+  "meaning": "이국적인, 외래의",
+  "norm": "exotic"
+ },
+ {
+  "word": "fabric",
+  "meaning": "직물, 천",
+  "norm": "fabric"
+ },
+ {
+  "word": "generalization",
+  "meaning": "일반화",
+  "norm": "generalization"
+ },
+ {
+  "word": "guidance",
+  "meaning": "지도, 안내",
+  "norm": "guidance"
+ },
+ {
+  "word": "gum",
+  "meaning": "껌, 접착제",
+  "norm": "gum"
+ },
+ {
+  "word": "hesitant",
+  "meaning": "주저하는, 망설이는",
+  "norm": "hesitant"
+ },
+ {
+  "word": "indicator",
+  "meaning": "지표, 표시",
+  "norm": "indicator"
+ },
+ {
+  "word": "individually",
+  "meaning": "개별적으로, 따로",
+  "norm": "individually"
+ },
+ {
+  "word": "junior",
+  "meaning": "하급의, 손아래의, 후배",
+  "norm": "junior"
+ },
+ {
+  "word": "lifestyle",
+  "meaning": "생활 방식, 라이프스타일",
+  "norm": "lifestyle"
+ },
+ {
+  "word": "likewise",
+  "meaning": "마찬가지로, 똑같이",
+  "norm": "likewise"
+ },
+ {
+  "word": "morale",
+  "meaning": "사기, 의욕",
+  "norm": "morale"
+ },
+ {
+  "word": "orchestra",
+  "meaning": "오케스트라, 관현악단",
+  "norm": "orchestra"
+ },
+ {
+  "word": "organizational",
+  "meaning": "조직의, 조직적인",
+  "norm": "organizational"
+ },
+ {
+  "word": "outlook",
+  "meaning": "관점, 전망",
+  "norm": "outlook"
+ },
+ {
+  "word": "physics",
+  "meaning": "물리학",
+  "norm": "physics"
+ },
+ {
+  "word": "pole",
+  "meaning": "기둥, 막대",
+  "norm": "pole"
+ },
+ {
+  "word": "puzzle",
+  "meaning": "수수께끼, 퍼즐",
+  "norm": "puzzle"
+ },
+ {
+  "word": "reflexive",
+  "meaning": "재귀적인, 반사적인",
+  "norm": "reflexive"
+ },
+ {
+  "word": "snowy",
+  "meaning": "눈이 오는, 눈 덮인",
+  "norm": "snowy"
+ },
+ {
+  "word": "steak",
+  "meaning": "스테이크",
+  "norm": "steak"
+ },
+ {
+  "word": "sticker",
+  "meaning": "스티커",
+  "norm": "sticker"
+ },
+ {
+  "word": "telecommunication",
+  "meaning": "원격 통신, 전기 통신",
+  "norm": "telecommunication"
+ },
+ {
+  "word": "timely",
+  "meaning": "시기적절한, 때맞춘",
+  "norm": "timely"
+ },
+ {
+  "word": "uncomfortable",
+  "meaning": "불편한, 거북한",
+  "norm": "uncomfortable"
+ },
+ {
+  "word": "amenity",
+  "meaning": "편의 시설",
+  "norm": "amenity"
+ },
+ {
+  "word": "approximate",
+  "meaning": "대략의, 어림잡다",
+  "norm": "approximate"
+ },
+ {
+  "word": "await",
+  "meaning": "기다리다",
+  "norm": "await"
+ },
+ {
+  "word": "barbecue",
+  "meaning": "바비큐",
+  "norm": "barbecue"
+ },
+ {
+  "word": "beginner",
+  "meaning": "초보자",
+  "norm": "beginner"
+ },
+ {
+  "word": "biology",
+  "meaning": "생물학",
+  "norm": "biology"
+ },
+ {
+  "word": "blanket",
+  "meaning": "담요",
+  "norm": "blanket"
+ },
+ {
+  "word": "chairperson",
+  "meaning": "의장, 회장",
+  "norm": "chairperson"
+ },
+ {
+  "word": "charitable",
+  "meaning": "자선의, 자비로운",
+  "norm": "charitable"
+ },
+ {
+  "word": "checkup",
+  "meaning": "검진, 점검",
+  "norm": "checkup"
+ },
+ {
+  "word": "cooler",
+  "meaning": "아이스박스, 냉각기",
+  "norm": "cooler"
+ },
+ {
+  "word": "crane",
+  "meaning": "기중기, 크레인, 두루미",
+  "norm": "crane"
+ },
+ {
+  "word": "dealership",
+  "meaning": "대리점, 판매 대리점",
+  "norm": "dealership"
+ },
+ {
+  "word": "dependable",
+  "meaning": "믿을 수 있는, 신뢰할 수 있는",
+  "norm": "dependable"
+ },
+ {
+  "word": "disconnect",
+  "meaning": "연결을 끊다, 분리하다",
+  "norm": "disconnect"
+ },
+ {
+  "word": "dispose",
+  "meaning": "처분하다, 처리하다, 버리다",
+  "norm": "dispose"
+ },
+ {
+  "word": "disrupt",
+  "meaning": "방해하다, 지장을 주다",
+  "norm": "disrupt"
+ },
+ {
+  "word": "dynamic",
+  "meaning": "역동적인, 활동적인",
+  "norm": "dynamic"
+ },
+ {
+  "word": "enthusiastically",
+  "meaning": "열정적으로, 열광적으로",
+  "norm": "enthusiastically"
+ },
+ {
+  "word": "freelance",
+  "meaning": "프리랜서의, 자유 계약의",
+  "norm": "freelance"
+ },
+ {
+  "word": "grill",
+  "meaning": "그릴, 석쇠, 굽다",
+  "norm": "grill"
+ },
+ {
+  "word": "habitual",
+  "meaning": "습관적인, 상습적인",
+  "norm": "habitual"
+ },
+ {
+  "word": "internationally",
+  "meaning": "국제적으로",
+  "norm": "internationally"
+ },
+ {
+  "word": "invaluable",
+  "meaning": "매우 귀중한, 값을 매길 수 없는",
+  "norm": "invaluable"
+ },
+ {
+  "word": "messenger",
+  "meaning": "전달자, 배달원, 메신저",
+  "norm": "messenger"
+ },
+ {
+  "word": "paperback",
+  "meaning": "문고판, 종이 표지 책",
+  "norm": "paperback"
+ },
+ {
+  "word": "rebate",
+  "meaning": "환급, 리베이트",
+  "norm": "rebate"
+ },
+ {
+  "word": "recur",
+  "meaning": "재발하다, 되풀이되다",
+  "norm": "recur"
+ },
+ {
+  "word": "reproduce",
+  "meaning": "복제하다, 재현하다, 번식하다",
+  "norm": "reproduce"
+ },
+ {
+  "word": "spray",
+  "meaning": "뿌리다, 분사하다, 스프레이",
+  "norm": "spray"
+ },
+ {
+  "word": "staple",
+  "meaning": "스테이플러 심, 철침, 주요 상품",
+  "norm": "staple"
+ },
+ {
+  "word": "strategic",
+  "meaning": "전략적인",
+  "norm": "strategic"
+ },
+ {
+  "word": "stripe",
+  "meaning": "줄무늬",
+  "norm": "stripe"
+ },
+ {
+  "word": "teen",
+  "meaning": "십대",
+  "norm": "teen"
+ },
+ {
+  "word": "tempt",
+  "meaning": "유혹하다, 부추기다",
+  "norm": "tempt"
+ },
+ {
+  "word": "timer",
+  "meaning": "타이머",
+  "norm": "timer"
+ },
+ {
+  "word": "unload",
+  "meaning": "내리다, 짐을 내리다",
+  "norm": "unload"
+ },
+ {
+  "word": "unusually",
+  "meaning": "유난히, 이례적으로",
+  "norm": "unusually"
+ },
+ {
+  "word": "vacate",
+  "meaning": "비우다, 떠나다",
+  "norm": "vacate"
+ },
+ {
+  "word": "whale",
+  "meaning": "고래",
+  "norm": "whale"
+ },
+ {
+  "word": "wisely",
+  "meaning": "현명하게",
+  "norm": "wisely"
+ },
+ {
+  "word": "amateur",
+  "meaning": "아마추어, 비전문가",
+  "norm": "amateur"
+ },
+ {
+  "word": "ambassador",
+  "meaning": "대사, 홍보대사",
+  "norm": "ambassador"
+ },
+ {
+  "word": "anew",
+  "meaning": "새로, 다시",
+  "norm": "anew"
+ },
+ {
+  "word": "architectural",
+  "meaning": "건축의, 건축학적인",
+  "norm": "architectural"
+ },
+ {
+  "word": "attain",
+  "meaning": "달성하다, 얻다",
+  "norm": "attain"
+ },
+ {
+  "word": "balloon",
+  "meaning": "풍선",
+  "norm": "balloon"
+ },
+ {
+  "word": "blueprint",
+  "meaning": "청사진, 설계도",
+  "norm": "blueprint"
+ },
+ {
+  "word": "bug",
+  "meaning": "벌레, 곤충, 결함",
+  "norm": "bug"
+ },
+ {
+  "word": "circuit",
+  "meaning": "회로, 순회로",
+  "norm": "circuit"
+ },
+ {
+  "word": "clap",
+  "meaning": "박수 치다, 박수",
+  "norm": "clap"
+ },
+ {
+  "word": "commerce",
+  "meaning": "상업, 무역",
+  "norm": "commerce"
+ },
+ {
+  "word": "cord",
+  "meaning": "전선, 코드, 끈",
+  "norm": "cord"
+ },
+ {
+  "word": "counselor",
+  "meaning": "상담사, 카운슬러",
+  "norm": "counselor"
+ },
+ {
+  "word": "debit",
+  "meaning": "인출, 차변",
+  "norm": "debit"
+ },
+ {
+  "word": "dependence",
+  "meaning": "의존, 의지",
+  "norm": "dependence"
+ },
+ {
+  "word": "distraction",
+  "meaning": "주의 산만, 방해 요소",
+  "norm": "distraction"
+ },
+ {
+  "word": "downsize",
+  "meaning": "축소하다, 감원하다",
+  "norm": "downsize"
+ },
+ {
+  "word": "elephant",
+  "meaning": "코끼리",
+  "norm": "elephant"
+ },
+ {
+  "word": "enthusiasm",
+  "meaning": "열정, 열의",
+  "norm": "enthusiasm"
+ },
+ {
+  "word": "enthusiast",
+  "meaning": "애호가, 열성 팬",
+  "norm": "enthusiast"
+ },
+ {
+  "word": "flexibility",
+  "meaning": "유연성, 융통성",
+  "norm": "flexibility"
+ },
+ {
+  "word": "flextime",
+  "meaning": "탄력 근무제, 유연 근무제",
+  "norm": "flextime"
+ },
+ {
+  "word": "fortunately",
+  "meaning": "다행히",
+  "norm": "fortunately"
+ },
+ {
+  "word": "freighter",
+  "meaning": "화물선",
+  "norm": "freighter"
+ },
+ {
+  "word": "generator",
+  "meaning": "발전기",
+  "norm": "generator"
+ },
+ {
+  "word": "hallway",
+  "meaning": "복도",
+  "norm": "hallway"
+ },
+ {
+  "word": "hamburger",
+  "meaning": "햄버거",
+  "norm": "hamburger"
+ },
+ {
+  "word": "hazard",
+  "meaning": "위험, 위험 요소",
+  "norm": "hazard"
+ },
+ {
+  "word": "homeowner",
+  "meaning": "주택 소유자, 집주인",
+  "norm": "homeowner"
+ },
+ {
+  "word": "imperative",
+  "meaning": "필수적인, 긴급한",
+  "norm": "imperative"
+ },
+ {
+  "word": "inflate",
+  "meaning": "부풀리다, 팽창시키다, 인상하다",
+  "norm": "inflate"
+ },
+ {
+  "word": "insert",
+  "meaning": "넣다, 삽입하다",
+  "norm": "insert"
+ },
+ {
+  "word": "lecturer",
+  "meaning": "강사, 강연자",
+  "norm": "lecturer"
+ },
+ {
+  "word": "meaningful",
+  "meaning": "의미 있는",
+  "norm": "meaningful"
+ },
+ {
+  "word": "memorize",
+  "meaning": "암기하다, 외우다",
+  "norm": "memorize"
+ },
+ {
+  "word": "merchant",
+  "meaning": "상인",
+  "norm": "merchant"
+ },
+ {
+  "word": "modification",
+  "meaning": "수정, 변경",
+  "norm": "modification"
+ },
+ {
+  "word": "occupant",
+  "meaning": "거주자, 입주자, 탑승자",
+  "norm": "occupant"
+ },
+ {
+  "word": "overcharge",
+  "meaning": "과다 청구하다, 바가지 씌우다",
+  "norm": "overcharge"
+ },
+ {
+  "word": "oversee",
+  "meaning": "총괄하다, 감독하다",
+  "norm": "oversee"
+ },
+ {
+  "word": "petition",
+  "meaning": "청원, 탄원서",
+  "norm": "petition"
+ },
+ {
+  "word": "pillow",
+  "meaning": "베개",
+  "norm": "pillow"
+ },
+ {
+  "word": "popcorn",
+  "meaning": "팝콘",
+  "norm": "popcorn"
+ },
+ {
+  "word": "pottery",
+  "meaning": "도자기, 도예",
+  "norm": "pottery"
+ },
+ {
+  "word": "professionally",
+  "meaning": "직업적으로, 전문적으로",
+  "norm": "professionally"
+ },
+ {
+  "word": "publicize",
+  "meaning": "홍보하다, 알리다",
+  "norm": "publicize"
+ },
+ {
+  "word": "ray",
+  "meaning": "광선, 빛",
+  "norm": "ray"
+ },
+ {
+  "word": "redecorate",
+  "meaning": "실내를 새로 꾸미다, 개장하다",
+  "norm": "redecorate"
+ },
+ {
+  "word": "refinery",
+  "meaning": "정제소, 정유 공장",
+  "norm": "refinery"
+ },
+ {
+  "word": "refresh",
+  "meaning": "상쾌하게 하다, 새롭게 하다",
+  "norm": "refresh"
+ },
+ {
+  "word": "refundable",
+  "meaning": "환불 가능한",
+  "norm": "refundable"
+ },
+ {
+  "word": "reimbursement",
+  "meaning": "상환, 환급",
+  "norm": "reimbursement"
+ },
+ {
+  "word": "reliability",
+  "meaning": "신뢰성, 신뢰도",
+  "norm": "reliability"
+ },
+ {
+  "word": "sewer",
+  "meaning": "하수도, 하수관",
+  "norm": "sewer"
+ },
+ {
+  "word": "skate",
+  "meaning": "스케이트를 타다, 미끄러지다",
+  "norm": "skate"
+ },
+ {
+  "word": "skateboard",
+  "meaning": "스케이트보드",
+  "norm": "skateboard"
+ },
+ {
+  "word": "sleepy",
+  "meaning": "졸린, 졸음이 오는",
+  "norm": "sleepy"
+ },
+ {
+  "word": "tailor",
+  "meaning": "맞추다, 조정하다, 재단사",
+  "norm": "tailor"
+ },
+ {
+  "word": "termination",
+  "meaning": "종료, 해지, 해고",
+  "norm": "termination"
+ },
+ {
+  "word": "theft",
+  "meaning": "절도, 도난",
+  "norm": "theft"
+ },
+ {
+  "word": "thunderstorm",
+  "meaning": "뇌우, 폭풍우",
+  "norm": "thunderstorm"
+ },
+ {
+  "word": "transmission",
+  "meaning": "전송, 송신",
+  "norm": "transmission"
+ },
+ {
+  "word": "transmit",
+  "meaning": "전송하다, 보내다",
+  "norm": "transmit"
+ },
+ {
+  "word": "unused",
+  "meaning": "사용하지 않은, 미사용의",
+  "norm": "unused"
+ },
+ {
+  "word": "waive",
+  "meaning": "면제하다, 포기하다",
+  "norm": "waive"
+ },
+ {
+  "word": "yen",
+  "meaning": "엔, 엔화",
+  "norm": "yen"
+ },
+ {
+  "word": "activate",
+  "meaning": "작동시키다, 활성화하다",
+  "norm": "activate"
+ },
+ {
+  "word": "additionally",
+  "meaning": "게다가, 추가로",
+  "norm": "additionally"
+ },
+ {
+  "word": "affirmative",
+  "meaning": "긍정적인, 동의하는",
+  "norm": "affirmative"
+ },
+ {
+  "word": "baker",
+  "meaning": "제빵사",
+  "norm": "baker"
+ },
+ {
+  "word": "brainstorm",
+  "meaning": "브레인스토밍, 아이디어 회의",
+  "norm": "brainstorm"
+ },
+ {
+  "word": "cage",
+  "meaning": "우리, 새장",
+  "norm": "cage"
+ },
+ {
+  "word": "cinema",
+  "meaning": "영화관, 극장",
+  "norm": "cinema"
+ },
+ {
+  "word": "collaboration",
+  "meaning": "협력, 공동 작업",
+  "norm": "collaboration"
+ },
+ {
+  "word": "condominium",
+  "meaning": "아파트, 분양 아파트",
+  "norm": "condominium"
+ },
+ {
+  "word": "consecutive",
+  "meaning": "연속적인, 연이은",
+  "norm": "consecutive"
+ },
+ {
+  "word": "cordless",
+  "meaning": "무선의, 코드 없는",
+  "norm": "cordless"
+ },
+ {
+  "word": "deluxe",
+  "meaning": "고급의, 호화로운",
+  "norm": "deluxe"
+ },
+ {
+  "word": "desirable",
+  "meaning": "바람직한, 탐나는",
+  "norm": "desirable"
+ },
+ {
+  "word": "discrepancy",
+  "meaning": "불일치, 차이",
+  "norm": "discrepancy"
+ },
+ {
+  "word": "dispatch",
+  "meaning": "발송하다, 파견하다",
+  "norm": "dispatch"
+ },
+ {
+  "word": "drawback",
+  "meaning": "단점, 결점",
+  "norm": "drawback"
+ },
+ {
+  "word": "dull",
+  "meaning": "지루한, 따분한, 무딘",
+  "norm": "dull"
+ },
+ {
+  "word": "economically",
+  "meaning": "경제적으로",
+  "norm": "economically"
+ },
+ {
+  "word": "evenly",
+  "meaning": "고르게, 균등하게",
+  "norm": "evenly"
+ },
+ {
+  "word": "excellence",
+  "meaning": "탁월함, 우수성",
+  "norm": "excellence"
+ },
+ {
+  "word": "exclusively",
+  "meaning": "독점적으로, 오로지",
+  "norm": "exclusively"
+ },
+ {
+  "word": "farewell",
+  "meaning": "작별, 송별",
+  "norm": "farewell"
+ },
+ {
+  "word": "fatigue",
+  "meaning": "피로, 피곤",
+  "norm": "fatigue"
+ },
+ {
+  "word": "fiscal",
+  "meaning": "재정의, 회계의",
+  "norm": "fiscal"
+ },
+ {
+  "word": "fleet",
+  "meaning": "함대, 선단, 차량단",
+  "norm": "fleet"
+ },
+ {
+  "word": "flour",
+  "meaning": "밀가루",
+  "norm": "flour"
+ },
+ {
+  "word": "fog",
+  "meaning": "안개",
+  "norm": "fog"
+ },
+ {
+  "word": "formally",
+  "meaning": "공식적으로, 정식으로",
+  "norm": "formally"
+ },
+ {
+  "word": "gram",
+  "meaning": "그램",
+  "norm": "gram"
+ },
+ {
+  "word": "handbook",
+  "meaning": "안내서, 편람, 핸드북",
+  "norm": "handbook"
+ },
+ {
+  "word": "headphone",
+  "meaning": "헤드폰",
+  "norm": "headphone"
+ },
+ {
+  "word": "heater",
+  "meaning": "난방기, 히터",
+  "norm": "heater"
+ },
+ {
+  "word": "helmet",
+  "meaning": "헬멧",
+  "norm": "helmet"
+ },
+ {
+  "word": "hiker",
+  "meaning": "도보 여행자, 등산객",
+  "norm": "hiker"
+ },
+ {
+  "word": "homeless",
+  "meaning": "집 없는, 노숙하는",
+  "norm": "homeless"
+ },
+ {
+  "word": "lighter",
+  "meaning": "더 가벼운, 라이터",
+  "norm": "lighter"
+ },
+ {
+  "word": "loudly",
+  "meaning": "큰 소리로, 시끄럽게",
+  "norm": "loudly"
+ },
+ {
+  "word": "loyalty",
+  "meaning": "충성, 충성도",
+  "norm": "loyalty"
+ },
+ {
+  "word": "microwave",
+  "meaning": "전자레인지",
+  "norm": "microwave"
+ },
+ {
+  "word": "misidentify",
+  "meaning": "잘못 식별하다, 오인하다",
+  "norm": "misidentify"
+ },
+ {
+  "word": "neat",
+  "meaning": "깔끔한, 단정한",
+  "norm": "neat"
+ },
+ {
+  "word": "nomination",
+  "meaning": "지명, 추천",
+  "norm": "nomination"
+ },
+ {
+  "word": "officially",
+  "meaning": "공식적으로",
+  "norm": "officially"
+ },
+ {
+  "word": "outfit",
+  "meaning": "의상, 옷차림",
+  "norm": "outfit"
+ },
+ {
+  "word": "pastry",
+  "meaning": "페이스트리",
+  "norm": "pastry"
+ },
+ {
+  "word": "personalize",
+  "meaning": "개인 맞춤화하다, 개인화하다",
+  "norm": "personalize"
+ },
+ {
+  "word": "poorly",
+  "meaning": "형편없이, 서투르게, 불충분하게",
+  "norm": "poorly"
+ },
+ {
+  "word": "prestigious",
+  "meaning": "명망 있는, 일류의",
+  "norm": "prestigious"
+ },
+ {
+  "word": "purser",
+  "meaning": "사무장, 선박 사무장",
+  "norm": "purser"
+ },
+ {
+  "word": "reassure",
+  "meaning": "안심시키다",
+  "norm": "reassure"
+ },
+ {
+  "word": "resume",
+  "meaning": "재개하다, 다시 시작하다",
+  "norm": "resume"
+ },
+ {
+  "word": "reunion",
+  "meaning": "동창회, 재회",
+  "norm": "reunion"
+ },
+ {
+  "word": "revolutionize",
+  "meaning": "혁신하다, 혁명을 일으키다",
+  "norm": "revolutionize"
+ },
+ {
+  "word": "seafood",
+  "meaning": "해산물",
+  "norm": "seafood"
+ },
+ {
+  "word": "signify",
+  "meaning": "의미하다, 나타내다",
+  "norm": "signify"
+ },
+ {
+  "word": "slot",
+  "meaning": "투입구, 틈, 시간대",
+  "norm": "slot"
+ },
+ {
+  "word": "steer",
+  "meaning": "조종하다, 이끌다",
+  "norm": "steer"
+ },
+ {
+  "word": "sue",
+  "meaning": "고소하다, 소송을 제기하다",
+  "norm": "sue"
+ },
+ {
+  "word": "superb",
+  "meaning": "최고의, 훌륭한",
+  "norm": "superb"
+ },
+ {
+  "word": "traditionally",
+  "meaning": "전통적으로",
+  "norm": "traditionally"
+ },
+ {
+  "word": "underway",
+  "meaning": "진행 중인",
+  "norm": "underway"
+ },
+ {
+  "word": "unpleasant",
+  "meaning": "불쾌한, 불편한",
+  "norm": "unpleasant"
+ },
+ {
+  "word": "violin",
+  "meaning": "바이올린",
+  "norm": "violin"
+ },
+ {
+  "word": "ward",
+  "meaning": "선거구, 구, 병동",
+  "norm": "ward"
+ },
+ {
+  "word": "worthwhile",
+  "meaning": "가치 있는, 보람 있는",
+  "norm": "worthwhile"
+ },
+ {
+  "word": "adapter",
+  "meaning": "어댑터",
+  "norm": "adapter"
+ },
+ {
+  "word": "advisable",
+  "meaning": "바람직한, 권할 만한",
+  "norm": "advisable"
+ },
+ {
+  "word": "archive",
+  "meaning": "기록 보관소, 자료실",
+  "norm": "archive"
+ },
+ {
+  "word": "artistic",
+  "meaning": "예술적인",
+  "norm": "artistic"
+ },
+ {
+  "word": "assurance",
+  "meaning": "확신, 보증, 장담",
+  "norm": "assurance"
+ },
+ {
+  "word": "athletic",
+  "meaning": "운동의, 체육의, 탄탄한",
+  "norm": "athletic"
+ },
+ {
+  "word": "attire",
+  "meaning": "복장, 의복",
+  "norm": "attire"
+ },
+ {
+  "word": "auditor",
+  "meaning": "감사관, 회계 감사인",
+  "norm": "auditor"
+ },
+ {
+  "word": "bankruptcy",
+  "meaning": "파산",
+  "norm": "bankruptcy"
+ },
+ {
+  "word": "bulk",
+  "meaning": "대량, 대부분",
+  "norm": "bulk"
+ },
+ {
+  "word": "butter",
+  "meaning": "버터",
+  "norm": "butter"
+ },
+ {
+  "word": "centimeter",
+  "meaning": "센티미터",
+  "norm": "centimeter"
+ },
+ {
+  "word": "circulate",
+  "meaning": "순환하다, 회람시키다, 퍼뜨리다",
+  "norm": "circulate"
+ },
+ {
+  "word": "comb",
+  "meaning": "빗다, 빗",
+  "norm": "comb"
+ },
+ {
+  "word": "comfortably",
+  "meaning": "편안하게, 쉽게",
+  "norm": "comfortably"
+ },
+ {
+  "word": "compliance",
+  "meaning": "준수, 따름",
+  "norm": "compliance"
+ },
+ {
+  "word": "contraction",
+  "meaning": "수축, 축소",
+  "norm": "contraction"
+ },
+ {
+  "word": "cookbook",
+  "meaning": "요리책",
+  "norm": "cookbook"
+ },
+ {
+  "word": "cushion",
+  "meaning": "쿠션, 방석",
+  "norm": "cushion"
+ },
+ {
+  "word": "dose",
+  "meaning": "복용량, 투여량",
+  "norm": "dose"
+ },
+ {
+  "word": "drum",
+  "meaning": "북, 드럼",
+  "norm": "drum"
+ },
+ {
+  "word": "embed",
+  "meaning": "박다, 끼워 넣다, 내장하다",
+  "norm": "embed"
+ },
+ {
+  "word": "evacuate",
+  "meaning": "대피시키다, 대피하다",
+  "norm": "evacuate"
+ },
+ {
+  "word": "expedite",
+  "meaning": "신속히 처리하다, 촉진하다",
+  "norm": "expedite"
+ },
+ {
+  "word": "extinguisher",
+  "meaning": "소화기",
+  "norm": "extinguisher"
+ },
+ {
+  "word": "familiarity",
+  "meaning": "익숙함, 친숙함",
+  "norm": "familiarity"
+ },
+ {
+  "word": "flaw",
+  "meaning": "결함, 결점",
+  "norm": "flaw"
+ },
+ {
+  "word": "fluctuate",
+  "meaning": "변동하다, 오르내리다",
+  "norm": "fluctuate"
+ },
+ {
+  "word": "fluent",
+  "meaning": "유창한",
+  "norm": "fluent"
+ },
+ {
+  "word": "honestly",
+  "meaning": "정말로, 솔직히",
+  "norm": "honestly"
+ },
+ {
+  "word": "housekeep",
+  "meaning": "살림하다, 가사를 돌보다",
+  "norm": "housekeep"
+ },
+ {
+  "word": "hurricane",
+  "meaning": "허리케인, 폭풍",
+  "norm": "hurricane"
+ },
+ {
+  "word": "hygiene",
+  "meaning": "위생",
+  "norm": "hygiene"
+ },
+ {
+  "word": "integral",
+  "meaning": "필수적인, 없어서는 안 될",
+  "norm": "integral"
+ },
+ {
+  "word": "interactive",
+  "meaning": "상호적인, 대화형의",
+  "norm": "interactive"
+ },
+ {
+  "word": "interfere",
+  "meaning": "간섭하다, 방해하다",
+  "norm": "interfere"
+ },
+ {
+  "word": "kilogram",
+  "meaning": "킬로그램",
+  "norm": "kilogram"
+ },
+ {
+  "word": "layoff",
+  "meaning": "해고, 정리 해고",
+  "norm": "layoff"
+ },
+ {
+  "word": "lightweight",
+  "meaning": "가벼운, 경량의",
+  "norm": "lightweight"
+ },
+ {
+  "word": "merit",
+  "meaning": "받을 만하다, 가치가 있다, 장점",
+  "norm": "merit"
+ },
+ {
+  "word": "necklace",
+  "meaning": "목걸이",
+  "norm": "necklace"
+ },
+ {
+  "word": "needy",
+  "meaning": "가난한, 궁핍한",
+  "norm": "needy"
+ },
+ {
+  "word": "overpay",
+  "meaning": "과다 지불하다, 초과 지급하다",
+  "norm": "overpay"
+ },
+ {
+  "word": "pamphlet",
+  "meaning": "소책자, 팸플릿",
+  "norm": "pamphlet"
+ },
+ {
+  "word": "partial",
+  "meaning": "부분적인, 일부의",
+  "norm": "partial"
+ },
+ {
+  "word": "penalize",
+  "meaning": "처벌하다, 불이익을 주다",
+  "norm": "penalize"
+ },
+ {
+  "word": "pollute",
+  "meaning": "오염시키다",
+  "norm": "pollute"
+ },
+ {
+  "word": "prescribe",
+  "meaning": "규정하다, 지시하다, 처방하다",
+  "norm": "prescribe"
+ },
+ {
+  "word": "probable",
+  "meaning": "있을 법한, 개연성 있는",
+  "norm": "probable"
+ },
+ {
+  "word": "rainfall",
+  "meaning": "강우, 강우량",
+  "norm": "rainfall"
+ },
+ {
+  "word": "relocation",
+  "meaning": "이전, 재배치",
+  "norm": "relocation"
+ },
+ {
+  "word": "residence",
+  "meaning": "거주지, 주택, 거주",
+  "norm": "residence"
+ },
+ {
+  "word": "retrieve",
+  "meaning": "되찾다, 회수하다",
+  "norm": "retrieve"
+ },
+ {
+  "word": "rider",
+  "meaning": "타는 사람, 승객, 기수",
+  "norm": "rider"
+ },
+ {
+  "word": "rubber",
+  "meaning": "고무",
+  "norm": "rubber"
+ },
+ {
+  "word": "rug",
+  "meaning": "깔개, 러그",
+  "norm": "rug"
+ },
+ {
+  "word": "sharply",
+  "meaning": "날카롭게, 신랄하게, 급격히",
+  "norm": "sharply"
+ },
+ {
+  "word": "similarity",
+  "meaning": "유사성, 닮음",
+  "norm": "similarity"
+ },
+ {
+  "word": "someday",
+  "meaning": "언젠가",
+  "norm": "someday"
+ },
+ {
+  "word": "spectator",
+  "meaning": "관중, 구경꾼",
+  "norm": "spectator"
+ },
+ {
+  "word": "stereo",
+  "meaning": "스테레오, 음향 기기",
+  "norm": "stereo"
+ },
+ {
+  "word": "storeroom",
+  "meaning": "창고, 저장실",
+  "norm": "storeroom"
+ },
+ {
+  "word": "subsidize",
+  "meaning": "보조금을 주다, 지원하다",
+  "norm": "subsidize"
+ },
+ {
+  "word": "suspicious",
+  "meaning": "의심스러운, 수상한",
+  "norm": "suspicious"
+ },
+ {
+  "word": "tasty",
+  "meaning": "맛있는, 풍미 있는",
+  "norm": "tasty"
+ },
+ {
+  "word": "terrific",
+  "meaning": "훌륭한, 멋진",
+  "norm": "terrific"
+ },
+ {
+  "word": "underground",
+  "meaning": "지하의, 지하",
+  "norm": "underground"
+ },
+ {
+  "word": "unpaid",
+  "meaning": "무급의, 미지급의",
+  "norm": "unpaid"
+ },
+ {
+  "word": "volleyball",
+  "meaning": "배구",
+  "norm": "volleyball"
+ },
+ {
+  "word": "wheelchair",
+  "meaning": "휠체어",
+  "norm": "wheelchair"
+ },
+ {
+  "word": "whoever",
+  "meaning": "누구든지",
+  "norm": "whoever"
+ },
+ {
+  "word": "wool",
+  "meaning": "양모, 털",
+  "norm": "wool"
+ },
+ {
+  "word": "wrinkle",
+  "meaning": "주름, 구김",
+  "norm": "wrinkle"
+ },
+ {
+  "word": "accuracy",
+  "meaning": "정확성, 정확도",
+  "norm": "accuracy"
+ },
+ {
+  "word": "anyhow",
+  "meaning": "어쨌든, 아무튼",
+  "norm": "anyhow"
+ },
+ {
+  "word": "appetizer",
+  "meaning": "전채 요리, 애피타이저",
+  "norm": "appetizer"
+ },
+ {
+  "word": "arc",
+  "meaning": "호, 원호",
+  "norm": "arc"
+ },
+ {
+  "word": "audition",
+  "meaning": "오디션",
+  "norm": "audition"
+ },
+ {
+  "word": "backpack",
+  "meaning": "배낭",
+  "norm": "backpack"
+ },
+ {
+  "word": "ballroom",
+  "meaning": "무도회장, 연회장",
+  "norm": "ballroom"
+ },
+ {
+  "word": "beneficial",
+  "meaning": "유익한, 이로운",
+  "norm": "beneficial"
+ },
+ {
+  "word": "biography",
+  "meaning": "전기, 일대기",
+  "norm": "biography"
+ },
+ {
+  "word": "bound",
+  "meaning": "묶인, 향하는, 틀림없는",
+  "norm": "bound"
+ },
+ {
+  "word": "broom",
+  "meaning": "빗자루",
+  "norm": "broom"
+ },
+ {
+  "word": "cheeseburger",
+  "meaning": "치즈버거",
+  "norm": "cheeseburger"
+ },
+ {
+  "word": "chilly",
+  "meaning": "쌀쌀한, 추운",
+  "norm": "chilly"
+ },
+ {
+  "word": "circus",
+  "meaning": "서커스, 소동",
+  "norm": "circus"
+ },
+ {
+  "word": "compliment",
+  "meaning": "칭찬, 찬사",
+  "norm": "compliment"
+ },
+ {
+  "word": "consignment",
+  "meaning": "위탁 화물, 탁송품",
+  "norm": "consignment"
+ },
+ {
+  "word": "continental",
+  "meaning": "대륙의, 본토의",
+  "norm": "continental"
+ },
+ {
+  "word": "copyright",
+  "meaning": "저작권",
+  "norm": "copyright"
+ },
+ {
+  "word": "countryside",
+  "meaning": "시골, 전원 지대",
+  "norm": "countryside"
+ },
+ {
+  "word": "demolish",
+  "meaning": "철거하다, 파괴하다",
+  "norm": "demolish"
+ },
+ {
+  "word": "departmental",
+  "meaning": "부서의, 부문의",
+  "norm": "departmental"
+ },
+ {
+  "word": "devastate",
+  "meaning": "황폐화하다, 완전히 파괴하다",
+  "norm": "devastate"
+ },
+ {
+  "word": "diagnostic",
+  "meaning": "진단의, 진단적인",
+  "norm": "diagnostic"
+ },
+ {
+  "word": "diagram",
+  "meaning": "도표, 도해",
+  "norm": "diagram"
+ },
+ {
+  "word": "diamond",
+  "meaning": "다이아몬드",
+  "norm": "diamond"
+ },
+ {
+  "word": "disable",
+  "meaning": "비활성화하다, 무력하게 하다",
+  "norm": "disable"
+ },
+ {
+  "word": "disgust",
+  "meaning": "혐오감, 역겨움",
+  "norm": "disgust"
+ },
+ {
+  "word": "donut",
+  "meaning": "도넛",
+  "norm": "donut"
+ },
+ {
+  "word": "doorman",
+  "meaning": "도어맨, 문지기",
+  "norm": "doorman"
+ },
+ {
+  "word": "electronically",
+  "meaning": "전자적으로, 전자 방식으로",
+  "norm": "electronically"
+ },
+ {
+  "word": "elevate",
+  "meaning": "높이다, 들어 올리다, 승진시키다",
+  "norm": "elevate"
+ },
+ {
+  "word": "engagement",
+  "meaning": "참여, 약속, 약혼",
+  "norm": "engagement"
+ },
+ {
+  "word": "enrollment",
+  "meaning": "등록, 등록자 수",
+  "norm": "enrollment"
+ },
+ {
+  "word": "euro",
+  "meaning": "유로, 유로화",
+  "norm": "euro"
+ },
+ {
+  "word": "forbid",
+  "meaning": "금하다, 못 하게 하다",
+  "norm": "forbid"
+ },
+ {
+  "word": "fork",
+  "meaning": "포크",
+  "norm": "fork"
+ },
+ {
+  "word": "foster",
+  "meaning": "조성하다, 촉진하다, 양육하다",
+  "norm": "foster"
+ },
+ {
+  "word": "getaway",
+  "meaning": "도주, 짧은 휴가, 휴양지",
+  "norm": "getaway"
+ },
+ {
+  "word": "gossip",
+  "meaning": "험담하다, 수다 떨다, 소문",
+  "norm": "gossip"
+ },
+ {
+  "word": "hacker",
+  "meaning": "해커",
+  "norm": "hacker"
+ },
+ {
+  "word": "hardworking",
+  "meaning": "근면한, 열심히 일하는",
+  "norm": "hardworking"
+ },
+ {
+  "word": "impatient",
+  "meaning": "성급한, 참을성 없는",
+  "norm": "impatient"
+ },
+ {
+  "word": "indirect",
+  "meaning": "간접적인, 우회하는",
+  "norm": "indirect"
+ },
+ {
+  "word": "interpreter",
+  "meaning": "통역사, 통역가",
+  "norm": "interpreter"
+ },
+ {
+  "word": "intersection",
+  "meaning": "교차로, 교차점",
+  "norm": "intersection"
+ },
+ {
+  "word": "irrelevant",
+  "meaning": "무관한, 상관없는",
+  "norm": "irrelevant"
+ },
+ {
+  "word": "jeans",
+  "meaning": "청바지",
+  "norm": "jeans"
+ },
+ {
+  "word": "journalism",
+  "meaning": "언론, 저널리즘",
+  "norm": "journalism"
+ },
+ {
+  "word": "letterhead",
+  "meaning": "회사 편지지, 레터헤드",
+  "norm": "letterhead"
+ },
+ {
+  "word": "lifeguard",
+  "meaning": "인명 구조원, 안전 요원",
+  "norm": "lifeguard"
+ },
+ {
+  "word": "modem",
+  "meaning": "모뎀",
+  "norm": "modem"
+ },
+ {
+  "word": "monument",
+  "meaning": "기념비, 기념물",
+  "norm": "monument"
+ },
+ {
+  "word": "mosquito",
+  "meaning": "모기",
+  "norm": "mosquito"
+ },
+ {
+  "word": "obligate",
+  "meaning": "의무를 지우다, 강요하다",
+  "norm": "obligate"
+ },
+ {
+  "word": "oblige",
+  "meaning": "강요하다, 의무를 지우다, 호의를 베풀다",
+  "norm": "oblige"
+ },
+ {
+  "word": "occurrence",
+  "meaning": "발생, 사건",
+  "norm": "occurrence"
+ },
+ {
+  "word": "operational",
+  "meaning": "가동 중인, 운영상의",
+  "norm": "operational"
+ },
+ {
+  "word": "outage",
+  "meaning": "정전, 중단",
+  "norm": "outage"
+ },
+ {
+  "word": "overcrowd",
+  "meaning": "과밀하게 하다, 붐비게 하다",
+  "norm": "overcrowd"
+ },
+ {
+  "word": "paralegal",
+  "meaning": "법률 보조원",
+  "norm": "paralegal"
+ },
+ {
+  "word": "partially",
+  "meaning": "부분적으로",
+  "norm": "partially"
+ },
+ {
+  "word": "pepper",
+  "meaning": "후추",
+  "norm": "pepper"
+ },
+ {
+  "word": "permanently",
+  "meaning": "영구적으로, 영원히",
+  "norm": "permanently"
+ },
+ {
+  "word": "plow",
+  "meaning": "헤치고 나아가다, 쟁기질하다",
+  "norm": "plow"
+ },
+ {
+  "word": "query",
+  "meaning": "문의, 질문, 문의하다",
+  "norm": "query"
+ },
+ {
+  "word": "railway",
+  "meaning": "철도",
+  "norm": "railway"
+ },
+ {
+  "word": "raincoat",
+  "meaning": "우비, 비옷",
+  "norm": "raincoat"
+ },
+ {
+  "word": "reconsider",
+  "meaning": "재고하다, 다시 생각하다",
+  "norm": "reconsider"
+ },
+ {
+  "word": "redesign",
+  "meaning": "재설계하다, 다시 디자인하다",
+  "norm": "redesign"
+ },
+ {
+  "word": "rehearsal",
+  "meaning": "리허설, 예행연습",
+  "norm": "rehearsal"
+ },
+ {
+  "word": "relaxation",
+  "meaning": "휴식, 이완",
+  "norm": "relaxation"
+ },
+ {
+  "word": "repetition",
+  "meaning": "반복",
+  "norm": "repetition"
+ },
+ {
+  "word": "retreat",
+  "meaning": "후퇴하다, 물러나다, 수련회",
+  "norm": "retreat"
+ },
+ {
+  "word": "salon",
+  "meaning": "미용실, 상점",
+  "norm": "salon"
+ },
+ {
+  "word": "satellite",
+  "meaning": "지사, 분점, 위성",
+  "norm": "satellite"
+ },
+ {
+  "word": "scenery",
+  "meaning": "경치, 풍경",
+  "norm": "scenery"
+ },
+ {
+  "word": "serial",
+  "meaning": "연속적인, 연재의",
+  "norm": "serial"
+ },
+ {
+  "word": "sew",
+  "meaning": "바느질하다, 꿰매다",
+  "norm": "sew"
+ },
+ {
+  "word": "sketch",
+  "meaning": "스케치, 밑그림, 개요",
+  "norm": "sketch"
+ },
+ {
+  "word": "smartphone",
+  "meaning": "스마트폰",
+  "norm": "smartphone"
+ },
+ {
+  "word": "soar",
+  "meaning": "날아오르다, 치솟다, 급등하다",
+  "norm": "soar"
+ },
+ {
+  "word": "stimulus",
+  "meaning": "자극, 동기, 촉진제",
+  "norm": "stimulus"
+ },
+ {
+  "word": "stockbroker",
+  "meaning": "주식 중개인",
+  "norm": "stockbroker"
+ },
+ {
+  "word": "tablecloth",
+  "meaning": "식탁보",
+  "norm": "tablecloth"
+ },
+ {
+  "word": "thirsty",
+  "meaning": "목마른, 갈증 나는",
+  "norm": "thirsty"
+ },
+ {
+  "word": "thrill",
+  "meaning": "전율, 흥분, 스릴",
+  "norm": "thrill"
+ },
+ {
+  "word": "tile",
+  "meaning": "타일, 기와",
+  "norm": "tile"
+ },
+ {
+  "word": "toiletry",
+  "meaning": "세면도구, 화장품",
+  "norm": "toiletry"
+ },
+ {
+  "word": "trademark",
+  "meaning": "상표, 트레이드마크",
+  "norm": "trademark"
+ },
+ {
+  "word": "tropical",
+  "meaning": "열대의, 열대성의",
+  "norm": "tropical"
+ },
+ {
+  "word": "tuna",
+  "meaning": "참치",
+  "norm": "tuna"
+ },
+ {
+  "word": "unemployed",
+  "meaning": "실직한, 실업의",
+  "norm": "unemployed"
+ },
+ {
+  "word": "validate",
+  "meaning": "확인하다, 승인하다, 입증하다",
+  "norm": "validate"
+ },
+ {
+  "word": "vanilla",
+  "meaning": "바닐라",
+  "norm": "vanilla"
+ },
+ {
+  "word": "willingness",
+  "meaning": "의향, 기꺼이 하는 마음",
+  "norm": "willingness"
+ },
+ {
+  "word": "wristwatch",
+  "meaning": "손목시계",
+  "norm": "wristwatch"
+ },
+ {
+  "word": "abide",
+  "meaning": "참다, 견디다, 준수하다",
+  "norm": "abide"
+ },
+ {
+  "word": "actively",
+  "meaning": "적극적으로, 활발히",
+  "norm": "actively"
+ },
+ {
+  "word": "allergy",
+  "meaning": "알레르기",
+  "norm": "allergy"
+ },
+ {
+  "word": "apprehensive",
+  "meaning": "걱정하는, 불안한",
+  "norm": "apprehensive"
+ },
+ {
+  "word": "automotive",
+  "meaning": "자동차의",
+  "norm": "automotive"
+ },
+ {
+  "word": "bacteria",
+  "meaning": "박테리아, 세균",
+  "norm": "bacteria"
+ },
+ {
+  "word": "broaden",
+  "meaning": "넓히다, 확대하다",
+  "norm": "broaden"
+ },
+ {
+  "word": "bulb",
+  "meaning": "전구, 구근",
+  "norm": "bulb"
+ },
+ {
+  "word": "by-law",
+  "meaning": "내규, 조례",
+  "norm": "by-law"
+ },
+ {
+  "word": "cheer",
+  "meaning": "응원하다, 환호하다",
+  "norm": "cheer"
+ },
+ {
+  "word": "complication",
+  "meaning": "복잡한 문제, 합병증",
+  "norm": "complication"
+ },
+ {
+  "word": "considerate",
+  "meaning": "사려 깊은, 배려하는",
+  "norm": "considerate"
+ },
+ {
+  "word": "daytime",
+  "meaning": "낮, 주간",
+  "norm": "daytime"
+ },
+ {
+  "word": "decoration",
+  "meaning": "장식, 장식품",
+  "norm": "decoration"
+ },
+ {
+  "word": "discard",
+  "meaning": "버리다, 폐기하다",
+  "norm": "discard"
+ },
+ {
+  "word": "drastically",
+  "meaning": "급격하게, 과감하게, 크게",
+  "norm": "drastically"
+ },
+ {
+  "word": "erase",
+  "meaning": "지우다, 삭제하다",
+  "norm": "erase"
+ },
+ {
+  "word": "explorer",
+  "meaning": "탐험가",
+  "norm": "explorer"
+ },
+ {
+  "word": "factual",
+  "meaning": "사실에 입각한, 사실의",
+  "norm": "factual"
+ },
+ {
+  "word": "fixture",
+  "meaning": "설비, 붙박이 시설",
+  "norm": "fixture"
+ },
+ {
+  "word": "footwear",
+  "meaning": "신발, 신발류",
+  "norm": "footwear"
+ },
+ {
+  "word": "genre",
+  "meaning": "장르",
+  "norm": "genre"
+ },
+ {
+  "word": "gymnasium",
+  "meaning": "체육관",
+  "norm": "gymnasium"
+ },
+ {
+  "word": "hereby",
+  "meaning": "이로써, 이에 의하여",
+  "norm": "hereby"
+ },
+ {
+  "word": "hesitation",
+  "meaning": "주저, 망설임",
+  "norm": "hesitation"
+ },
+ {
+  "word": "homemade",
+  "meaning": "집에서 만든, 수제의",
+  "norm": "homemade"
+ },
+ {
+  "word": "hospitality",
+  "meaning": "환대, 접대, 서비스업",
+  "norm": "hospitality"
+ },
+ {
+  "word": "incoming",
+  "meaning": "들어오는, 도착하는, 신임의",
+  "norm": "incoming"
+ },
+ {
+  "word": "induction",
+  "meaning": "입회, 취임, 신입 교육",
+  "norm": "induction"
+ },
+ {
+  "word": "inspiration",
+  "meaning": "영감, 자극",
+  "norm": "inspiration"
+ },
+ {
+  "word": "intently",
+  "meaning": "골똘히, 열중하여",
+  "norm": "intently"
+ },
+ {
+  "word": "mower",
+  "meaning": "잔디 깎는 기계, 예초기",
+  "norm": "mower"
+ },
+ {
+  "word": "nutrition",
+  "meaning": "영양, 영양학",
+  "norm": "nutrition"
+ },
+ {
+  "word": "restatement",
+  "meaning": "재진술, 다시 말하기",
+  "norm": "restatement"
+ },
+ {
+  "word": "sedan",
+  "meaning": "세단, 승용차",
+  "norm": "sedan"
+ },
+ {
+  "word": "sunscreen",
+  "meaning": "자외선 차단제, 선크림",
+  "norm": "sunscreen"
+ },
+ {
+  "word": "wellness",
+  "meaning": "건강, 웰빙",
+  "norm": "wellness"
+ },
+ {
+  "word": "workbook",
+  "meaning": "문제집, 연습장, 워크북",
+  "norm": "workbook"
+ },
+ {
+  "word": "bookcase",
+  "meaning": "책장",
+  "norm": "bookcase"
+ },
+ {
+  "word": "cleanliness",
+  "meaning": "청결, 깨끗함",
+  "norm": "cleanliness"
+ },
+ {
+  "word": "contestant",
+  "meaning": "참가자, 경쟁자",
+  "norm": "contestant"
+ },
+ {
+  "word": "ethics",
+  "meaning": "윤리, 도덕",
+  "norm": "ethics"
+ },
+ {
+  "word": "healthful",
+  "meaning": "건강에 좋은, 몸에 좋은",
+  "norm": "healthful"
+ },
+ {
+  "word": "inefficient",
+  "meaning": "비효율적인, 무능한",
+  "norm": "inefficient"
+ },
+ {
+  "word": "liter",
+  "meaning": "리터",
+  "norm": "liter"
+ },
+ {
+  "word": "recession",
+  "meaning": "경기 침체, 불황",
+  "norm": "recession"
+ },
+ {
+  "word": "timeline",
+  "meaning": "연표, 일정표",
+  "norm": "timeline"
+ },
+ {
+  "word": "unreliable",
+  "meaning": "신뢰할 수 없는, 믿을 수 없는",
+  "norm": "unreliable"
+ },
+ {
+  "word": "acclaim",
+  "meaning": "찬사, 호평, 칭찬",
+  "norm": "acclaim"
+ },
+ {
+  "word": "chronic",
+  "meaning": "만성적인, 고질적인",
+  "norm": "chronic"
+ },
+ {
+  "word": "resemble",
+  "meaning": "닮다, 비슷하다",
+  "norm": "resemble"
+ },
+ {
+  "word": "unauthorized",
+  "meaning": "승인되지 않은, 무단의",
+  "norm": "unauthorized"
+ },
+ {
+  "word": "violate",
+  "meaning": "위반하다, 어기다",
+  "norm": "violate"
+ },
+ {
+  "word": "unplug",
+  "meaning": "플러그를 뽑다",
+  "norm": "unplug"
+ },
+ {
+  "word": "videoconference",
+  "meaning": "화상 회의",
+  "norm": "videoconference"
+ }
+]

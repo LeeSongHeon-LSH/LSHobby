@@ -1,5 +1,5 @@
 // 예문 백필 배치 — Tatoeba 원문 우선, 부족분만 Gemini 번역·생성 (결정: grill 세션 2026-08-21)
-// 실행: node --env-file=.env scripts/backfill-sentences.mjs [es|en] [--budget N]
+// 실행: node --env-file=.env scripts/backfill-sentences.mjs [es|en] [--budget N] [--limit N]
 //
 // 정책:
 // - 예문 0개인 단어만 처리 (재실행 안전 — 완료 단어는 건너뜀)
@@ -47,12 +47,21 @@ const args = process.argv.slice(2);
 const langFilter = args.find((a) => !a.startsWith("--"));
 const budgetArg = args.indexOf("--budget");
 const BUDGET = budgetArg >= 0 ? Number(args[budgetArg + 1]) : 230;
+// 한 실행에서 언어당 다루는 단어 수 상한 (2026-12-08, TSL로 en 대상 ~1,300) — Tatoeba·Gemini 장애일엔
+// 429로 일찍 끝나지 않고 대상 전체를 돈다. 단어당 Tatoeba 2패스 × 타임아웃 5초라 200이면 언어당 ~35분,
+// 두 언어여도 유닛의 TimeoutStartSec=2h 안에 든다
+const limitArg = args.indexOf("--limit");
+const LIMIT = limitArg >= 0 ? Number(args[limitArg + 1]) : 200;
 if (langFilter && !LANGS[langFilter]) {
   console.error(`알 수 없는 언어: ${langFilter} (es | en)`);
   process.exit(1);
 }
 if (!Number.isFinite(BUDGET) || BUDGET <= 0) {
   console.error("--budget 값이 올바르지 않습니다");
+  process.exit(1);
+}
+if (!Number.isInteger(LIMIT) || LIMIT <= 0) {
+  console.error("--limit 값이 올바르지 않습니다");
   process.exit(1);
 }
 if (!process.env.GEMINI_API_KEY) {
@@ -315,8 +324,11 @@ async function backfillLang(code) {
     supabase.from(cfg.sentenceTable).select("word_id").order("id"),
   );
   const have = new Set(haveRows.map((r) => r.word_id));
-  const targets = words.filter((w) => !have.has(w.id));
-  console.log(`대상: ${targets.length}단어 (전체 ${words.length}, 예문 보유 ${have.size})`);
+  const missing = words.filter((w) => !have.has(w.id));
+  const targets = missing.slice(0, LIMIT);
+  console.log(
+    `대상: ${targets.length}단어 (예문 없음 ${missing.length} 중 상한 ${LIMIT}, 전체 ${words.length}, 예문 보유 ${have.size})`,
+  );
 
   const stat = { tatoeba: 0, generated: 0, failed: 0, unreached: 0, done: 0 };
   for (let g = 0; g < targets.length; g += GROUP) {
